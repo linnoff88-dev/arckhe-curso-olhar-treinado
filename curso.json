@@ -1,19 +1,19 @@
 {
   "id": "olhar-treinado-v62",
-  "titulo": "Olhar Treinado v6.2 — Gosto Visual e Estéticas",
+  "titulo": "Olhar Treinado v6.2 â€” Gosto Visual e EstÃ©ticas",
   "titulo_html": "Treine seu <em>olhar</em>",
   "curso_curto": "Olhar v6.2",
-  "kicker": "Olhar Treinado v6.2 · 4 módulos · 12 aulas",
-  "lead": "Transforme gosto em decisões que você consegue explicar. Observe referências, compare estéticas e produza estudos próprios com critérios claros.",
+  "kicker": "Olhar Treinado v6.2 Â· 4 mÃ³dulos Â· 12 aulas",
+  "lead": "Transforme gosto em decisÃµes que vocÃª consegue explicar. Observe referÃªncias, compare estÃ©ticas e produza estudos prÃ³prios com critÃ©rios claros.",
   "imagem_trilha": "assets/img/trilha.webp",
-  "alt_trilha": "Fotógrafo e produtora cultural observam referências visuais para uma feira de bairro.",
-  "rodape": "Olhar Treinado v6.2 · INEMA.CLUB PRO · <a href=\"landing.html\">sobre o curso</a>",
+  "alt_trilha": "FotÃ³grafo e produtora cultural observam referÃªncias visuais para uma feira de bairro.",
+  "rodape": "Olhar Treinado v6.2 Â· ARCKHÉ AI PRO Â· <a href=\"landing.html\">sobre o curso</a>",
   "landing": "landing.html",
   "glossario": true,
   "modulos": [
     {
-      "titulo": "Módulo 1 · Observe, selecione e descreva",
-      "resumo": "Você vai transformar uma coleção de imagens em um painel que ensina decisões visuais.",
+      "titulo": "MÃ³dulo 1 Â· Observe, selecione e descreva",
+      "resumo": "VocÃª vai transformar uma coleÃ§Ã£o de imagens em um painel que ensina decisÃµes visuais.",
       "aulas": [
         1,
         2,
@@ -21,8 +21,8 @@
       ]
     },
     {
-      "titulo": "Módulo 2 · Sete famílias estéticas, muitas possibilidades",
-      "resumo": "Você vai escolher uma direção pelo objetivo e descrevê-la sem depender de rótulos vagos.",
+      "titulo": "MÃ³dulo 2 Â· Sete famÃ­lias estÃ©ticas, muitas possibilidades",
+      "resumo": "VocÃª vai escolher uma direÃ§Ã£o pelo objetivo e descrevÃª-la sem depender de rÃ³tulos vagos.",
       "aulas": [
         4,
         5,
@@ -30,8 +30,8 @@
       ]
     },
     {
-      "titulo": "Módulo 3 · Desmonte referências e construa regras próprias",
-      "resumo": "Você vai relacionar cada decisão visual a uma função e testar uma técnica em trabalho próprio.",
+      "titulo": "MÃ³dulo 3 Â· Desmonte referÃªncias e construa regras prÃ³prias",
+      "resumo": "VocÃª vai relacionar cada decisÃ£o visual a uma funÃ§Ã£o e testar uma tÃ©cnica em trabalho prÃ³prio.",
       "aulas": [
         7,
         8,
@@ -39,8 +39,8 @@
       ]
     },
     {
-      "titulo": "Módulo 4 · Projeto final: sua direção visual em prática",
-      "resumo": "Você vai produzir três painéis, escolher uma linguagem e revisar uma peça com evidências.",
+      "titulo": "MÃ³dulo 4 Â· Projeto final: sua direÃ§Ã£o visual em prÃ¡tica",
+      "resumo": "VocÃª vai produzir trÃªs painÃ©is, escolher uma linguagem e revisar uma peÃ§a com evidÃªncias.",
       "aulas": [
         10,
         11,

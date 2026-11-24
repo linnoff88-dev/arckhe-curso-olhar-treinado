@@ -1,279 +1,279 @@
 [
   {
-    "titulo": "Escolha referências com uma pergunta",
-    "entrega": "selecionar três referências para estudar uma decisão",
-    "dor": "Uma coleção de imagens bonitas pode crescer sem ensinar uma decisão. Uma pergunta ajuda a selecionar referências que você consegue usar.",
+    "titulo": "Escolha referÃªncias com uma pergunta",
+    "entrega": "selecionar trÃªs referÃªncias para estudar uma decisÃ£o",
+    "dor": "Uma coleÃ§Ã£o de imagens bonitas pode crescer sem ensinar uma decisÃ£o. Uma pergunta ajuda a selecionar referÃªncias que vocÃª consegue usar.",
     "antes": "Guardar cinquenta imagens sem perguntar como a cor destaca o assunto.",
-    "depois": "Selecionar três referências para observar onde o amarelo aparece e como contrasta com o ambiente.",
+    "depois": "Selecionar trÃªs referÃªncias para observar onde o amarelo aparece e como contrasta com o ambiente.",
     "campos": [
       "Pergunta: onde o amarelo destaca o assunto?",
-      "Selecionar: três referências que ajudam a responder",
-      "Registrar: uma pista visível por imagem"
+      "Selecionar: trÃªs referÃªncias que ajudam a responder",
+      "Registrar: uma pista visÃ­vel por imagem"
     ],
     "passos": [
       "Nas Notas ou no papel, escreva a pergunta do exemplo ou uma do seu trabalho.",
-      "Escolha três fotos próprias ou três detalhes da ilustração desta aula. Se usar a ilustração, identifique cada impressão pela cena.",
-      "Para cada referência, responda à pergunta escolhida. Se usar a pergunta do exemplo, anote onde o amarelo aparece. Aceite não evidente ou detalhe insuficiente, explicando a limitação."
+      "Escolha trÃªs fotos prÃ³prias ou trÃªs detalhes da ilustraÃ§Ã£o desta aula. Se usar a ilustraÃ§Ã£o, identifique cada impressÃ£o pela cena.",
+      "Para cada referÃªncia, responda Ã  pergunta escolhida. Se usar a pergunta do exemplo, anote onde o amarelo aparece. Aceite nÃ£o evidente ou detalhe insuficiente, explicando a limitaÃ§Ã£o."
     ],
-    "molde": "Pergunta: onde o amarelo destaca o assunto?\nReferência 1: <foto ou impressão>. Pista: <cobertura, tecido, roupa>.\nReferência 2: <identificação>. Pista: <observação>.\nReferência 3: <identificação>. Pista: <observação>.",
-    "pronto": "três referências têm observação ou limite justificado",
-    "confira": "Não existe uma beleza universal que substitua o objetivo.",
-    "calma": "Sem fotos próprias agora, use as impressões na ilustração. Escreva o que consegue ver; marque detalhe insuficiente quando necessário.",
-    "q": "Uma imagem bonita não responde à pergunta do estudo. O que fazer?",
+    "molde": "Pergunta: onde o amarelo destaca o assunto?\nReferÃªncia 1: <foto ou impressÃ£o>. Pista: <cobertura, tecido, roupa>.\nReferÃªncia 2: <identificaÃ§Ã£o>. Pista: <observaÃ§Ã£o>.\nReferÃªncia 3: <identificaÃ§Ã£o>. Pista: <observaÃ§Ã£o>.",
+    "pronto": "trÃªs referÃªncias tÃªm observaÃ§Ã£o ou limite justificado",
+    "confira": "NÃ£o existe uma beleza universal que substitua o objetivo.",
+    "calma": "Sem fotos prÃ³prias agora, use as impressÃµes na ilustraÃ§Ã£o. Escreva o que consegue ver; marque detalhe insuficiente quando necessÃ¡rio.",
+    "q": "Uma imagem bonita nÃ£o responde Ã  pergunta do estudo. O que fazer?",
     "opcoes": [
       "Guardar como resposta principal",
       "Deixar fora deste painel",
       "Copiar todos os seus elementos"
     ],
     "correta": 1,
-    "observacao": "As quatro impressões mostram espaço, tecido, textura e pessoas. Cada uma pode responder a uma pergunta diferente.",
-    "tarefa": "Escolha referências com uma pergunta",
+    "observacao": "As quatro impressÃµes mostram espaÃ§o, tecido, textura e pessoas. Cada uma pode responder a uma pergunta diferente.",
+    "tarefa": "Escolha referÃªncias com uma pergunta",
     "resumo": [
       "Pergunta: onde o amarelo destaca o assunto?",
-      "Selecionar: três referências que ajudam a responder",
-      "Não existe uma beleza universal que substitua o objetivo."
+      "Selecionar: trÃªs referÃªncias que ajudam a responder",
+      "NÃ£o existe uma beleza universal que substitua o objetivo."
     ],
-    "ex1": "André, fotógrafo, aplica esta escolha ao material da feira Bairro Vivo: Selecionar três imagens para observar como a luz suave mostra tecidos e pessoas numa feira.",
-    "ex2": "Marina, produtora cultural, anota antes de escolher: Registrar: uma pista visível por imagem",
+    "ex1": "AndrÃ©, fotÃ³grafo, aplica esta escolha ao material da feira Bairro Vivo: Selecionar trÃªs imagens para observar como a luz suave mostra tecidos e pessoas numa feira.",
+    "ex2": "Marina, produtora cultural, anota antes de escolher: Registrar: uma pista visÃ­vel por imagem",
     "cartoes": [
       [
-        "Uma imagem bonita não responde à pergunta do estudo. O que fazer?",
+        "Uma imagem bonita nÃ£o responde Ã  pergunta do estudo. O que fazer?",
         "Deixar fora deste painel"
       ],
       [
-        "Qual limite você precisa lembrar ao aplicar esta decisão?",
-        "Não existe uma beleza universal que substitua o objetivo."
+        "Qual limite vocÃª precisa lembrar ao aplicar esta decisÃ£o?",
+        "NÃ£o existe uma beleza universal que substitua o objetivo."
       ],
       [
-        "Como reconhecer a conclusão desta prática?",
-        "três referências têm observação ou limite justificado"
+        "Como reconhecer a conclusÃ£o desta prÃ¡tica?",
+        "trÃªs referÃªncias tÃªm observaÃ§Ã£o ou limite justificado"
       ]
     ]
   },
   {
-    "titulo": "Separe o que vê do que interpreta",
-    "entrega": "registrar observações, interpretações e um padrão",
-    "dor": "Uma sensação não é a mesma coisa que uma evidência visível. Separar as duas evita transformar gosto pessoal em certeza sobre o público.",
-    "antes": "A fotografia prova que todas as pessoas sentirão calma.",
-    "depois": "A cena tem luz suave e poucos objetos. Isso pode sugerir calma para este projeto, mas continua sendo uma interpretação.",
+    "titulo": "Separe o que vÃª do que interpreta",
+    "entrega": "registrar observaÃ§Ãµes, interpretaÃ§Ãµes e um padrÃ£o",
+    "dor": "Uma sensaÃ§Ã£o nÃ£o Ã© a mesma coisa que uma evidÃªncia visÃ­vel. Separar as duas evita transformar gosto pessoal em certeza sobre o pÃºblico.",
+    "antes": "A fotografia prova que todas as pessoas sentirÃ£o calma.",
+    "depois": "A cena tem luz suave e poucos objetos. Isso pode sugerir calma para este projeto, mas continua sendo uma interpretaÃ§Ã£o.",
     "campos": [
-      "Observação: luz suave e cadeiras vazias",
-      "Interpretação: pode sugerir uma pausa",
-      "Padrão: procurar um sinal em mais de uma imagem"
+      "ObservaÃ§Ã£o: luz suave e cadeiras vazias",
+      "InterpretaÃ§Ã£o: pode sugerir uma pausa",
+      "PadrÃ£o: procurar um sinal em mais de uma imagem"
     ],
     "passos": [
-      "Observe as duas fotos ilustradas nesta aula ou duas fotos próprias. Abra as Notas.",
-      "Para cada uma, escreva duas coisas visíveis e uma sensação possível. Separe as linhas com os rótulos vejo e interpreto.",
-      "Procure uma característica repetida. Anote também uma diferença para não tratar as imagens como idênticas."
+      "Observe as duas fotos ilustradas nesta aula ou duas fotos prÃ³prias. Abra as Notas.",
+      "Para cada uma, escreva duas coisas visÃ­veis e uma sensaÃ§Ã£o possÃ­vel. Separe as linhas com os rÃ³tulos vejo e interpreto.",
+      "Procure uma caracterÃ­stica repetida. Anote tambÃ©m uma diferenÃ§a para nÃ£o tratar as imagens como idÃªnticas."
     ],
-    "molde": "Imagem A — vejo: <duas pistas>. Interpreto: <hipótese>.\nImagem B — vejo: <duas pistas>. Interpreto: <hipótese>.\nRepete: <sinal>. Difere: <sinal>.\nO que não posso concluir: <limite>.",
-    "pronto": "observação e interpretação aparecem em linhas separadas",
-    "confira": "Uma sensação proposta não é uma reação comprovada do público.",
-    "calma": "Comece por substantivos e cores: cadeira, tecido amarelo, fundo claro. Depois escreva a sensação como pode sugerir.",
-    "q": "Qual frase descreve algo visível, sem afirmar uma emoção?",
+    "molde": "Imagem A â€” vejo: <duas pistas>. Interpreto: <hipÃ³tese>.\nImagem B â€” vejo: <duas pistas>. Interpreto: <hipÃ³tese>.\nRepete: <sinal>. Difere: <sinal>.\nO que nÃ£o posso concluir: <limite>.",
+    "pronto": "observaÃ§Ã£o e interpretaÃ§Ã£o aparecem em linhas separadas",
+    "confira": "Uma sensaÃ§Ã£o proposta nÃ£o Ã© uma reaÃ§Ã£o comprovada do pÃºblico.",
+    "calma": "Comece por substantivos e cores: cadeira, tecido amarelo, fundo claro. Depois escreva a sensaÃ§Ã£o como pode sugerir.",
+    "q": "Qual frase descreve algo visÃ­vel, sem afirmar uma emoÃ§Ã£o?",
     "opcoes": [
       "Todo visitante vai se sentir acolhido",
       "A cena tem duas cadeiras",
-      "Esta é a melhor estética possível"
+      "Esta Ã© a melhor estÃ©tica possÃ­vel"
     ],
     "correta": 1,
-    "observacao": "As cadeiras e o tecido são observáveis. A atmosfera atribuída à luz é uma interpretação para conferir no contexto.",
-    "tarefa": "Separe o que vê do que interpreta",
+    "observacao": "As cadeiras e o tecido sÃ£o observÃ¡veis. A atmosfera atribuÃ­da Ã  luz Ã© uma interpretaÃ§Ã£o para conferir no contexto.",
+    "tarefa": "Separe o que vÃª do que interpreta",
     "resumo": [
-      "Observação: luz suave e cadeiras vazias",
-      "Interpretação: pode sugerir uma pausa",
-      "Uma sensação proposta não é uma reação comprovada do público."
+      "ObservaÃ§Ã£o: luz suave e cadeiras vazias",
+      "InterpretaÃ§Ã£o: pode sugerir uma pausa",
+      "Uma sensaÃ§Ã£o proposta nÃ£o Ã© uma reaÃ§Ã£o comprovada do pÃºblico."
     ],
-    "ex1": "André, fotógrafo, aplica esta escolha ao material da feira Bairro Vivo: A cena tem luz suave e poucos objetos. Isso pode sugerir calma para este projeto, mas continua sendo uma interpretação.",
-    "ex2": "Marina, produtora cultural, anota antes de escolher: Padrão: procurar um sinal em mais de uma imagem",
+    "ex1": "AndrÃ©, fotÃ³grafo, aplica esta escolha ao material da feira Bairro Vivo: A cena tem luz suave e poucos objetos. Isso pode sugerir calma para este projeto, mas continua sendo uma interpretaÃ§Ã£o.",
+    "ex2": "Marina, produtora cultural, anota antes de escolher: PadrÃ£o: procurar um sinal em mais de uma imagem",
     "cartoes": [
       [
-        "Qual frase descreve algo visível, sem afirmar uma emoção?",
+        "Qual frase descreve algo visÃ­vel, sem afirmar uma emoÃ§Ã£o?",
         "A cena tem duas cadeiras"
       ],
       [
-        "Qual limite você precisa lembrar ao aplicar esta decisão?",
-        "Uma sensação proposta não é uma reação comprovada do público."
+        "Qual limite vocÃª precisa lembrar ao aplicar esta decisÃ£o?",
+        "Uma sensaÃ§Ã£o proposta nÃ£o Ã© uma reaÃ§Ã£o comprovada do pÃºblico."
       ],
       [
-        "Como reconhecer a conclusão desta prática?",
-        "observação e interpretação aparecem em linhas separadas"
+        "Como reconhecer a conclusÃ£o desta prÃ¡tica?",
+        "observaÃ§Ã£o e interpretaÃ§Ã£o aparecem em linhas separadas"
       ]
     ]
   },
   {
-    "titulo": "Troque um adjetivo por escolhas visíveis",
-    "entrega": "criar uma foto ou desenho a partir de três decisões",
-    "dor": "Adjetivos amplos podem orientar direções diferentes. Traduzir a intenção em luz, cor e posição permite fazer e conferir um estudo.",
+    "titulo": "Troque um adjetivo por escolhas visÃ­veis",
+    "entrega": "criar uma foto ou desenho a partir de trÃªs decisÃµes",
+    "dor": "Adjetivos amplos podem orientar direÃ§Ãµes diferentes. Traduzir a intenÃ§Ã£o em luz, cor e posiÃ§Ã£o permite fazer e conferir um estudo.",
     "antes": "Quero uma imagem acolhedora, sem explicar o que isso significa.",
-    "depois": "Usar luz de janela, tecido ocre e duas cadeiras próximas. Fotografar e conferir se as três decisões aparecem.",
+    "depois": "Usar luz de janela, tecido ocre e duas cadeiras prÃ³ximas. Fotografar e conferir se as trÃªs decisÃµes aparecem.",
     "campos": [
-      "Intenção: acolher visitantes",
+      "IntenÃ§Ã£o: acolher visitantes",
       "Escolhas: luz suave, cor quente e proximidade",
-      "Estudo: uma foto própria e uma observação"
+      "Estudo: uma foto prÃ³pria e uma observaÃ§Ã£o"
     ],
     "passos": [
-      "Escolha um adjetivo para uma imagem do seu trabalho. Traduza em três escolhas de luz, cor ou composição nas Notas.",
-      "Fotografe uma composição simples perto de uma janela. Se não puder, desenhe no papel objeto, origem da luz e sombra. Identifique o método que usou.",
-      "Compare a foto ou desenho com as três escolhas. Registre qual apareceu e qual precisa de ajuste. Guarde estudo e ficha juntos."
+      "Escolha um adjetivo para uma imagem do seu trabalho. Traduza em trÃªs escolhas de luz, cor ou composiÃ§Ã£o nas Notas.",
+      "Fotografe uma composiÃ§Ã£o simples perto de uma janela. Se nÃ£o puder, desenhe no papel objeto, origem da luz e sombra. Identifique o mÃ©todo que usou.",
+      "Compare a foto ou desenho com as trÃªs escolhas. Registre qual apareceu e qual precisa de ajuste. Guarde estudo e ficha juntos."
     ],
-    "molde": "Intenção: <adjetivo>.\nLuz: <escolha>. Cor: <escolha>. Composição: <escolha>.\nEstudo: <foto na galeria ou desenho no papel>.\nApareceu: <evidência>. Revisar: <decisão>.",
-    "pronto": "uma foto ou desenho foi comparado às três escolhas",
-    "confira": "A tradução do adjetivo é uma hipótese, não uma fórmula universal.",
-    "calma": "Sem poder fotografar agora, desenhe a composição e registre estudo em desenho. Não descreva como foto uma imagem que ainda não fez.",
-    "q": "Qual pedido permite conferir a intenção acolhedora?",
+    "molde": "IntenÃ§Ã£o: <adjetivo>.\nLuz: <escolha>. Cor: <escolha>. ComposiÃ§Ã£o: <escolha>.\nEstudo: <foto na galeria ou desenho no papel>.\nApareceu: <evidÃªncia>. Revisar: <decisÃ£o>.",
+    "pronto": "uma foto ou desenho foi comparado Ã s trÃªs escolhas",
+    "confira": "A traduÃ§Ã£o do adjetivo Ã© uma hipÃ³tese, nÃ£o uma fÃ³rmula universal.",
+    "calma": "Sem poder fotografar agora, desenhe a composiÃ§Ã£o e registre estudo em desenho. NÃ£o descreva como foto uma imagem que ainda nÃ£o fez.",
+    "q": "Qual pedido permite conferir a intenÃ§Ã£o acolhedora?",
     "opcoes": [
-      "Acolhedor e incrível de verdade",
-      "Luz suave, ocre e cadeiras próximas",
-      "A melhor imagem que você imaginar"
+      "Acolhedor e incrÃ­vel de verdade",
+      "Luz suave, ocre e cadeiras prÃ³ximas",
+      "A melhor imagem que vocÃª imaginar"
     ],
     "correta": 1,
-    "observacao": "A janela, o tecido e a posição das cadeiras tornam a intenção concreta. Observe uma decisão de cada vez.",
-    "tarefa": "Troque um adjetivo por escolhas visíveis",
+    "observacao": "A janela, o tecido e a posiÃ§Ã£o das cadeiras tornam a intenÃ§Ã£o concreta. Observe uma decisÃ£o de cada vez.",
+    "tarefa": "Troque um adjetivo por escolhas visÃ­veis",
     "resumo": [
-      "Intenção: acolher visitantes",
+      "IntenÃ§Ã£o: acolher visitantes",
       "Escolhas: luz suave, cor quente e proximidade",
-      "A tradução do adjetivo é uma hipótese, não uma fórmula universal."
+      "A traduÃ§Ã£o do adjetivo Ã© uma hipÃ³tese, nÃ£o uma fÃ³rmula universal."
     ],
-    "ex1": "André, fotógrafo, aplica esta escolha ao material da feira Bairro Vivo: Usar luz de janela, tecido ocre e duas cadeiras próximas. Fotografar e conferir se as três decisões aparecem.",
-    "ex2": "Marina, produtora cultural, anota antes de escolher: Estudo: uma foto própria e uma observação",
+    "ex1": "AndrÃ©, fotÃ³grafo, aplica esta escolha ao material da feira Bairro Vivo: Usar luz de janela, tecido ocre e duas cadeiras prÃ³ximas. Fotografar e conferir se as trÃªs decisÃµes aparecem.",
+    "ex2": "Marina, produtora cultural, anota antes de escolher: Estudo: uma foto prÃ³pria e uma observaÃ§Ã£o",
     "cartoes": [
       [
-        "Qual pedido permite conferir a intenção acolhedora?",
-        "Luz suave, ocre e cadeiras próximas"
+        "Qual pedido permite conferir a intenÃ§Ã£o acolhedora?",
+        "Luz suave, ocre e cadeiras prÃ³ximas"
       ],
       [
-        "Qual limite você precisa lembrar ao aplicar esta decisão?",
-        "A tradução do adjetivo é uma hipótese, não uma fórmula universal."
+        "Qual limite vocÃª precisa lembrar ao aplicar esta decisÃ£o?",
+        "A traduÃ§Ã£o do adjetivo Ã© uma hipÃ³tese, nÃ£o uma fÃ³rmula universal."
       ],
       [
-        "Como reconhecer a conclusão desta prática?",
-        "uma foto ou desenho foi comparado às três escolhas"
+        "Como reconhecer a conclusÃ£o desta prÃ¡tica?",
+        "uma foto ou desenho foi comparado Ã s trÃªs escolhas"
       ]
     ]
   },
   {
-    "titulo": "Compare direções minimalista e editorial",
-    "entrega": "comparar duas direções pelo espaço e pela hierarquia",
-    "dor": "Uma escolha visual fica mais útil quando você consegue explicar o que observou. Nesta aula, transforme a impressão inicial numa decisão verificável.",
-    "antes": "Minimalista é sempre melhor; editorial precisa ter muita coisa.",
-    "depois": "A direção minimalista reduz elementos. A editorial organiza uma entrada marcante. Escolha pelo que a mensagem precisa comunicar.",
+    "titulo": "Compare direÃ§Ãµes minimalista e editorial",
+    "entrega": "comparar duas direÃ§Ãµes pelo espaÃ§o e pela hierarquia",
+    "dor": "Uma escolha visual fica mais Ãºtil quando vocÃª consegue explicar o que observou. Nesta aula, transforme a impressÃ£o inicial numa decisÃ£o verificÃ¡vel.",
+    "antes": "Minimalista Ã© sempre melhor; editorial precisa ter muita coisa.",
+    "depois": "A direÃ§Ã£o minimalista reduz elementos. A editorial organiza uma entrada marcante. Escolha pelo que a mensagem precisa comunicar.",
     "campos": [
-      "Minimalista: poucos elementos e espaço amplo",
-      "Editorial: composição e escala orientam a leitura",
-      "Objetivo comum: destacar a feira sem inventar informações"
+      "Minimalista: poucos elementos e espaÃ§o amplo",
+      "Editorial: composiÃ§Ã£o e escala orientam a leitura",
+      "Objetivo comum: destacar a feira sem inventar informaÃ§Ãµes"
     ],
     "passos": [
-      "Observe os dois estudos ilustrados: um com espaço amplo e outro com recorte mais intenso.",
-      "Nas Notas, registre onde seu olhar entra em cada composição. Cite tamanho, contraste ou espaço como pista.",
-      "Escolha uma direção para anunciar uma feira tranquila. Justifique e escreva quando a outra opção seria útil."
+      "Observe os dois estudos ilustrados: um com espaÃ§o amplo e outro com recorte mais intenso.",
+      "Nas Notas, registre onde seu olhar entra em cada composiÃ§Ã£o. Cite tamanho, contraste ou espaÃ§o como pista.",
+      "Escolha uma direÃ§Ã£o para anunciar uma feira tranquila. Justifique e escreva quando a outra opÃ§Ã£o seria Ãºtil."
     ],
-    "molde": "Objetivo: anunciar uma feira tranquila.\nEstudo com espaço amplo: olhar começa em <elemento>; pista <qual>.\nEstudo de recorte intenso: olhar começa em <elemento>; pista <qual>.\nEscolha: <direção + motivo>. Outra opção serviria para <uso>.",
-    "pronto": "duas direções foram comparadas com uma escolha justificada",
-    "confira": "As famílias são um mapa de estudo, não caixas rígidas.",
-    "calma": "Não precisa acertar um nome. Descreva primeiro o espaço, o tamanho dos elementos e o contraste.",
-    "q": "Qual critério orienta a escolha entre duas direções válidas?",
+    "molde": "Objetivo: anunciar uma feira tranquila.\nEstudo com espaÃ§o amplo: olhar comeÃ§a em <elemento>; pista <qual>.\nEstudo de recorte intenso: olhar comeÃ§a em <elemento>; pista <qual>.\nEscolha: <direÃ§Ã£o + motivo>. Outra opÃ§Ã£o serviria para <uso>.",
+    "pronto": "duas direÃ§Ãµes foram comparadas com uma escolha justificada",
+    "confira": "As famÃ­lias sÃ£o um mapa de estudo, nÃ£o caixas rÃ­gidas.",
+    "calma": "NÃ£o precisa acertar um nome. Descreva primeiro o espaÃ§o, o tamanho dos elementos e o contraste.",
+    "q": "Qual critÃ©rio orienta a escolha entre duas direÃ§Ãµes vÃ¡lidas?",
     "opcoes": [
       "O nome mais sofisticado",
-      "O objetivo da peça",
+      "O objetivo da peÃ§a",
       "Uma regra universal de beleza"
     ],
     "correta": 1,
-    "observacao": "Compare o espaço vazio e a escala da cobertura. Os dois estudos são opções válidas para objetivos diferentes.",
-    "tarefa": "Compare direções minimalista e editorial",
+    "observacao": "Compare o espaÃ§o vazio e a escala da cobertura. Os dois estudos sÃ£o opÃ§Ãµes vÃ¡lidas para objetivos diferentes.",
+    "tarefa": "Compare direÃ§Ãµes minimalista e editorial",
     "resumo": [
-      "Minimalista: poucos elementos e espaço amplo",
-      "Editorial: composição e escala orientam a leitura",
-      "As famílias são um mapa de estudo, não caixas rígidas."
+      "Minimalista: poucos elementos e espaÃ§o amplo",
+      "Editorial: composiÃ§Ã£o e escala orientam a leitura",
+      "As famÃ­lias sÃ£o um mapa de estudo, nÃ£o caixas rÃ­gidas."
     ],
-    "ex1": "André, fotógrafo, aplica esta escolha ao material da feira Bairro Vivo: A direção minimalista reduz elementos. A editorial organiza uma entrada marcante. Escolha pelo que a mensagem precisa comunicar.",
-    "ex2": "Marina, produtora cultural, anota antes de escolher: Objetivo comum: destacar a feira sem inventar informações",
+    "ex1": "AndrÃ©, fotÃ³grafo, aplica esta escolha ao material da feira Bairro Vivo: A direÃ§Ã£o minimalista reduz elementos. A editorial organiza uma entrada marcante. Escolha pelo que a mensagem precisa comunicar.",
+    "ex2": "Marina, produtora cultural, anota antes de escolher: Objetivo comum: destacar a feira sem inventar informaÃ§Ãµes",
     "cartoes": [
       [
-        "Qual critério orienta a escolha entre duas direções válidas?",
-        "O objetivo da peça"
+        "Qual critÃ©rio orienta a escolha entre duas direÃ§Ãµes vÃ¡lidas?",
+        "O objetivo da peÃ§a"
       ],
       [
-        "Qual limite você precisa lembrar ao aplicar esta decisão?",
-        "As famílias são um mapa de estudo, não caixas rígidas."
+        "Qual limite vocÃª precisa lembrar ao aplicar esta decisÃ£o?",
+        "As famÃ­lias sÃ£o um mapa de estudo, nÃ£o caixas rÃ­gidas."
       ],
       [
-        "Como reconhecer a conclusão desta prática?",
-        "duas direções foram comparadas com uma escolha justificada"
+        "Como reconhecer a conclusÃ£o desta prÃ¡tica?",
+        "duas direÃ§Ãµes foram comparadas com uma escolha justificada"
       ]
     ]
   },
   {
-    "titulo": "Reconheça sinais de quatro estéticas",
-    "entrega": "associar quatro estudos a pistas observáveis",
-    "dor": "Uma escolha visual fica mais útil quando você consegue explicar o que observou. Nesta aula, transforme a impressão inicial numa decisão verificável.",
-    "antes": "Basta escrever cinematográfico para obter uma narrativa precisa.",
-    "depois": "Descrever profundidade, contraste e situação. Para outra direção, escolher textura de impressão, luz direta ou relações de sonho.",
+    "titulo": "ReconheÃ§a sinais de quatro estÃ©ticas",
+    "entrega": "associar quatro estudos a pistas observÃ¡veis",
+    "dor": "Uma escolha visual fica mais Ãºtil quando vocÃª consegue explicar o que observou. Nesta aula, transforme a impressÃ£o inicial numa decisÃ£o verificÃ¡vel.",
+    "antes": "Basta escrever cARCKHÉtogrÃ¡fico para obter uma narrativa precisa.",
+    "depois": "Descrever profundidade, contraste e situaÃ§Ã£o. Para outra direÃ§Ã£o, escolher textura de impressÃ£o, luz direta ou relaÃ§Ãµes de sonho.",
     "campos": [
-      "Cinematográfica: profundidade e situação que sugere história",
-      "Onírica: relações de sonho; retrô: sinais de outra época",
+      "CARCKHÉtogrÃ¡fica: profundidade e situaÃ§Ã£o que sugere histÃ³ria",
+      "OnÃ­rica: relaÃ§Ãµes de sonho; retrÃ´: sinais de outra Ã©poca",
       "Crua: textura marcada e acabamento direto"
     ],
     "passos": [
-      "Observe os quatro cartões ilustrados. No papel, desenhe quatro caixas para anotar sua leitura: cinematográfica, onírica, retrô e crua.",
-      "Em cada caixa, registre uma pista visível: profundidade, relação impossível, desgaste de impressão ou luz direta. Não invente pistas escondidas.",
-      "Escolha uma para um estudo da feira. Escreva uma decisão a usar e outra a evitar para manter a mensagem clara."
+      "Observe os quatro cartÃµes ilustrados. No papel, desenhe quatro caixas para anotar sua leitura: cARCKHÉtogrÃ¡fica, onÃ­rica, retrÃ´ e crua.",
+      "Em cada caixa, registre uma pista visÃ­vel: profundidade, relaÃ§Ã£o impossÃ­vel, desgaste de impressÃ£o ou luz direta. NÃ£o invente pistas escondidas.",
+      "Escolha uma para um estudo da feira. Escreva uma decisÃ£o a usar e outra a evitar para manter a mensagem clara."
     ],
-    "molde": "Cinematográfica → pista <qual>.\nOnírica → pista <qual>.\nRetrô → pista <qual>.\nCrua → pista <qual>.\nMeu estudo: <direção>. Usar <decisão>. Evitar <decisão>.",
-    "pronto": "quatro direções têm pistas ou não evidente justificado; uma foi escolhida para o estudo",
-    "confira": "Um mesmo trabalho pode combinar sinais de várias famílias.",
-    "calma": "Onírica quer dizer linguagem de sonho. Se não encontrar uma pista numa ilustração, registre não evidente em vez de adivinhar.",
-    "q": "Uma imagem tem desgaste de impressão e cores desbotadas. Que hipótese faz sentido?",
+    "molde": "CARCKHÉtogrÃ¡fica â†’ pista <qual>.\nOnÃ­rica â†’ pista <qual>.\nRetrÃ´ â†’ pista <qual>.\nCrua â†’ pista <qual>.\nMeu estudo: <direÃ§Ã£o>. Usar <decisÃ£o>. Evitar <decisÃ£o>.",
+    "pronto": "quatro direÃ§Ãµes tÃªm pistas ou nÃ£o evidente justificado; uma foi escolhida para o estudo",
+    "confira": "Um mesmo trabalho pode combinar sinais de vÃ¡rias famÃ­lias.",
+    "calma": "OnÃ­rica quer dizer linguagem de sonho. Se nÃ£o encontrar uma pista numa ilustraÃ§Ã£o, registre nÃ£o evidente em vez de adivinhar.",
+    "q": "Uma imagem tem desgaste de impressÃ£o e cores desbotadas. Que hipÃ³tese faz sentido?",
     "opcoes": [
-      "Retrô, com justificativa",
-      "Futurista por regra obrigatória",
-      "Nenhuma leitura é possível"
+      "RetrÃ´, com justificativa",
+      "Futurista por regra obrigatÃ³ria",
+      "Nenhuma leitura Ã© possÃ­vel"
     ],
     "correta": 0,
-    "observacao": "Os quatro cartões variam luz, profundidade, textura e relação com a realidade. Nomeie a pista antes da estética.",
-    "tarefa": "Reconheça sinais de quatro estéticas",
+    "observacao": "Os quatro cartÃµes variam luz, profundidade, textura e relaÃ§Ã£o com a realidade. Nomeie a pista antes da estÃ©tica.",
+    "tarefa": "ReconheÃ§a sinais de quatro estÃ©ticas",
     "resumo": [
-      "Cinematográfica: profundidade e situação que sugere história",
-      "Onírica: relações de sonho; retrô: sinais de outra época",
-      "Um mesmo trabalho pode combinar sinais de várias famílias."
+      "CARCKHÉtogrÃ¡fica: profundidade e situaÃ§Ã£o que sugere histÃ³ria",
+      "OnÃ­rica: relaÃ§Ãµes de sonho; retrÃ´: sinais de outra Ã©poca",
+      "Um mesmo trabalho pode combinar sinais de vÃ¡rias famÃ­lias."
     ],
-    "ex1": "André, fotógrafo, aplica esta escolha ao material da feira Bairro Vivo: Descrever profundidade, contraste e situação. Para outra direção, escolher textura de impressão, luz direta ou relações de sonho.",
+    "ex1": "AndrÃ©, fotÃ³grafo, aplica esta escolha ao material da feira Bairro Vivo: Descrever profundidade, contraste e situaÃ§Ã£o. Para outra direÃ§Ã£o, escolher textura de impressÃ£o, luz direta ou relaÃ§Ãµes de sonho.",
     "ex2": "Marina, produtora cultural, anota antes de escolher: Crua: textura marcada e acabamento direto",
     "cartoes": [
       [
-        "Uma imagem tem desgaste de impressão e cores desbotadas. Que hipótese faz sentido?",
-        "Retrô, com justificativa"
+        "Uma imagem tem desgaste de impressÃ£o e cores desbotadas. Que hipÃ³tese faz sentido?",
+        "RetrÃ´, com justificativa"
       ],
       [
-        "Qual limite você precisa lembrar ao aplicar esta decisão?",
-        "Um mesmo trabalho pode combinar sinais de várias famílias."
+        "Qual limite vocÃª precisa lembrar ao aplicar esta decisÃ£o?",
+        "Um mesmo trabalho pode combinar sinais de vÃ¡rias famÃ­lias."
       ],
       [
-        "Como reconhecer a conclusão desta prática?",
-        "quatro direções têm pistas ou não evidente justificado; uma foi escolhida para o estudo"
+        "Como reconhecer a conclusÃ£o desta prÃ¡tica?",
+        "quatro direÃ§Ãµes tÃªm pistas ou nÃ£o evidente justificado; uma foi escolhida para o estudo"
       ]
     ]
   },
   {
     "titulo": "Misture estilos com uma prioridade",
-    "entrega": "escrever uma direção híbrida com base e acento",
-    "dor": "Uma escolha visual fica mais útil quando você consegue explicar o que observou. Nesta aula, transforme a impressão inicial numa decisão verificável.",
-    "antes": "Cinematográfico, retrô, futurista, minimalista e dramático, tudo no máximo.",
-    "depois": "Usar estrutura minimalista e um acento luminoso discreto. O produto da comunicação continua sendo a feira, não o efeito.",
+    "entrega": "escrever uma direÃ§Ã£o hÃ­brida com base e acento",
+    "dor": "Uma escolha visual fica mais Ãºtil quando vocÃª consegue explicar o que observou. Nesta aula, transforme a impressÃ£o inicial numa decisÃ£o verificÃ¡vel.",
+    "antes": "CARCKHÉtogrÃ¡fico, retrÃ´, futurista, minimalista e dramÃ¡tico, tudo no mÃ¡ximo.",
+    "depois": "Usar estrutura minimalista e um acento luminoso discreto. O produto da comunicaÃ§Ã£o continua sendo a feira, nÃ£o o efeito.",
     "campos": [
-      "Base: composição limpa e poucos elementos",
+      "Base: composiÃ§Ã£o limpa e poucos elementos",
       "Acento: uma linha luminosa discreta",
       "Limite: manter a cobertura amarela como assunto"
     ],
     "passos": [
-      "Escolha uma base entre as famílias estudadas. Se pulou as aulas, use minimalista: poucos elementos e espaço amplo.",
-      "Escolha um único acento de outra família. Nas Notas, diga onde entra e quanto espaço ocupa.",
-      "Desenhe a composição em um retângulo. Confira se a base ainda organiza o todo e o acento não esconde o assunto."
+      "Escolha uma base entre as famÃ­lias estudadas. Se pulou as aulas, use minimalista: poucos elementos e espaÃ§o amplo.",
+      "Escolha um Ãºnico acento de outra famÃ­lia. Nas Notas, diga onde entra e quanto espaÃ§o ocupa.",
+      "Desenhe a composiÃ§Ã£o em um retÃ¢ngulo. Confira se a base ainda organiza o todo e o acento nÃ£o esconde o assunto."
     ],
-    "molde": "Objetivo: destacar a feira Bairro Vivo.\nBase: poucos elementos e espaço creme amplo.\nAcento: uma linha azul-esverdeada luminosa.\nAssunto: cobertura amarela.\nLimite: o acento não cobre o assunto nem ocupa o fundo inteiro.",
+    "molde": "Objetivo: destacar a feira Bairro Vivo.\nBase: poucos elementos e espaÃ§o creme amplo.\nAcento: uma linha azul-esverdeada luminosa.\nAssunto: cobertura amarela.\nLimite: o acento nÃ£o cobre o assunto nem ocupa o fundo inteiro.",
     "pronto": "um desenho tem base, acento e limite claros",
-    "confira": "Uma mistura funciona melhor quando você explica o papel de cada parte.",
-    "calma": "Se o efeito domina tudo, reduza área ou intensidade. O nome híbrido não obriga a usar metade de cada estilo.",
+    "confira": "Uma mistura funciona melhor quando vocÃª explica o papel de cada parte.",
+    "calma": "Se o efeito domina tudo, reduza Ã¡rea ou intensidade. O nome hÃ­brido nÃ£o obriga a usar metade de cada estilo.",
     "q": "A linha luminosa esconde a cobertura da feira. O que ajustar?",
     "opcoes": [
       "Aumentar todos os efeitos",
@@ -281,14 +281,14 @@
       "Trocar o objetivo sem registrar"
     ],
     "correta": 1,
-    "observacao": "A ilustração mostra uma base geométrica com cobertura amarela. A linha luminosa é uma proposta do exercício: imagine ou desenhe esse acento sem tratar como algo já visível.",
+    "observacao": "A ilustraÃ§Ã£o mostra uma base geomÃ©trica com cobertura amarela. A linha luminosa Ã© uma proposta do exercÃ­cio: imagine ou desenhe esse acento sem tratar como algo jÃ¡ visÃ­vel.",
     "tarefa": "Misture estilos com uma prioridade",
     "resumo": [
-      "Base: composição limpa e poucos elementos",
+      "Base: composiÃ§Ã£o limpa e poucos elementos",
       "Acento: uma linha luminosa discreta",
-      "Uma mistura funciona melhor quando você explica o papel de cada parte."
+      "Uma mistura funciona melhor quando vocÃª explica o papel de cada parte."
     ],
-    "ex1": "André, fotógrafo, aplica esta escolha ao material da feira Bairro Vivo: Usar estrutura minimalista e um acento luminoso discreto. O produto da comunicação continua sendo a feira, não o efeito.",
+    "ex1": "AndrÃ©, fotÃ³grafo, aplica esta escolha ao material da feira Bairro Vivo: Usar estrutura minimalista e um acento luminoso discreto. O produto da comunicaÃ§Ã£o continua sendo a feira, nÃ£o o efeito.",
     "ex2": "Marina, produtora cultural, anota antes de escolher: Limite: manter a cobertura amarela como assunto",
     "cartoes": [
       [
@@ -296,318 +296,318 @@
         "Reduzir o acento"
       ],
       [
-        "Qual limite você precisa lembrar ao aplicar esta decisão?",
-        "Uma mistura funciona melhor quando você explica o papel de cada parte."
+        "Qual limite vocÃª precisa lembrar ao aplicar esta decisÃ£o?",
+        "Uma mistura funciona melhor quando vocÃª explica o papel de cada parte."
       ],
       [
-        "Como reconhecer a conclusão desta prática?",
+        "Como reconhecer a conclusÃ£o desta prÃ¡tica?",
         "um desenho tem base, acento e limite claros"
       ]
     ]
   },
   {
     "titulo": "Anote o caminho do seu olhar",
-    "entrega": "registrar uma hipótese de leitura e uma aplicação",
-    "dor": "Uma escolha visual fica mais útil quando você consegue explicar o que observou. Nesta aula, transforme a impressão inicial numa decisão verificável.",
-    "antes": "Este painel é lindo; não sei explicar por quê.",
+    "entrega": "registrar uma hipÃ³tese de leitura e uma aplicaÃ§Ã£o",
+    "dor": "Uma escolha visual fica mais Ãºtil quando vocÃª consegue explicar o que observou. Nesta aula, transforme a impressÃ£o inicial numa decisÃ£o verificÃ¡vel.",
+    "antes": "Este painel Ã© lindo; nÃ£o sei explicar por quÃª.",
     "depois": "Meu olhar entra na cobertura clara, passa pela cadeira e termina na planta. Vou usar um elemento dominante e um apoio discreto.",
     "campos": [
-      "Entrada: elemento que você percebe primeiro",
-      "Apoio: o segundo ponto de atenção",
-      "Aplicação: uma decisão para outra peça"
+      "Entrada: elemento que vocÃª percebe primeiro",
+      "Apoio: o segundo ponto de atenÃ§Ã£o",
+      "AplicaÃ§Ã£o: uma decisÃ£o para outra peÃ§a"
     ],
     "passos": [
-      "Para observar sem influência, prefira uma foto própria ainda não analisada. Olhe por cinco segundos e anote o primeiro elemento. Na ilustração, considere só a foto dentro do painel.",
-      "Registre segundo e terceiro pontos. Explique cada um com contraste, tamanho, direção ou proximidade.",
-      "Escreva uma aplicação: o que manteria numa imagem nova? Use o molde como exemplo, mas preserve sua observação real."
+      "Para observar sem influÃªncia, prefira uma foto prÃ³pria ainda nÃ£o analisada. Olhe por cinco segundos e anote o primeiro elemento. Na ilustraÃ§Ã£o, considere sÃ³ a foto dentro do painel.",
+      "Registre segundo e terceiro pontos. Explique cada um com contraste, tamanho, direÃ§Ã£o ou proximidade.",
+      "Escreva uma aplicaÃ§Ã£o: o que manteria numa imagem nova? Use o molde como exemplo, mas preserve sua observaÃ§Ã£o real."
     ],
-    "molde": "Primeiro vejo: <elemento + pista>.\nDepois: <elemento + pista>.\nPor fim: <elemento + pista>.\nHipótese: <percurso>.\nAplicação: <decisão para outra peça>.",
-    "pronto": "o percurso observado tem três pontos e uma aplicação",
-    "confira": "Seu percurso é uma hipótese, não uma medida de todos os leitores.",
-    "calma": "Se dois elementos disputarem atenção, registre a disputa. Isso já informa uma possível revisão.",
+    "molde": "Primeiro vejo: <elemento + pista>.\nDepois: <elemento + pista>.\nPor fim: <elemento + pista>.\nHipÃ³tese: <percurso>.\nAplicaÃ§Ã£o: <decisÃ£o para outra peÃ§a>.",
+    "pronto": "o percurso observado tem trÃªs pontos e uma aplicaÃ§Ã£o",
+    "confira": "Seu percurso Ã© uma hipÃ³tese, nÃ£o uma medida de todos os leitores.",
+    "calma": "Se dois elementos disputarem atenÃ§Ã£o, registre a disputa. Isso jÃ¡ informa uma possÃ­vel revisÃ£o.",
     "q": "Duas pessoas olharam primeiro para partes diferentes. O que isso mostra?",
     "opcoes": [
-      "Sua hipótese precisa de contexto",
+      "Sua hipÃ³tese precisa de contexto",
       "Uma das pessoas viu errado",
-      "Toda hierarquia visual é inútil"
+      "Toda hierarquia visual Ã© inÃºtil"
     ],
     "correta": 0,
-    "observacao": "As marcações já orientam o olhar para cobertura e cadeira. Para uma leitura espontânea, faça a prática com uma foto própria ainda não analisada.",
+    "observacao": "As marcaÃ§Ãµes jÃ¡ orientam o olhar para cobertura e cadeira. Para uma leitura espontÃ¢nea, faÃ§a a prÃ¡tica com uma foto prÃ³pria ainda nÃ£o analisada.",
     "tarefa": "Anote o caminho do seu olhar",
     "resumo": [
-      "Entrada: elemento que você percebe primeiro",
-      "Apoio: o segundo ponto de atenção",
-      "Seu percurso é uma hipótese, não uma medida de todos os leitores."
+      "Entrada: elemento que vocÃª percebe primeiro",
+      "Apoio: o segundo ponto de atenÃ§Ã£o",
+      "Seu percurso Ã© uma hipÃ³tese, nÃ£o uma medida de todos os leitores."
     ],
-    "ex1": "André, fotógrafo, aplica esta escolha ao material da feira Bairro Vivo: Meu olhar entra na cobertura clara, passa pela cadeira e termina na planta. Vou usar um elemento dominante e um apoio discreto.",
-    "ex2": "Marina, produtora cultural, anota antes de escolher: Aplicação: uma decisão para outra peça",
+    "ex1": "AndrÃ©, fotÃ³grafo, aplica esta escolha ao material da feira Bairro Vivo: Meu olhar entra na cobertura clara, passa pela cadeira e termina na planta. Vou usar um elemento dominante e um apoio discreto.",
+    "ex2": "Marina, produtora cultural, anota antes de escolher: AplicaÃ§Ã£o: uma decisÃ£o para outra peÃ§a",
     "cartoes": [
       [
         "Duas pessoas olharam primeiro para partes diferentes. O que isso mostra?",
-        "Sua hipótese precisa de contexto"
+        "Sua hipÃ³tese precisa de contexto"
       ],
       [
-        "Qual limite você precisa lembrar ao aplicar esta decisão?",
-        "Seu percurso é uma hipótese, não uma medida de todos os leitores."
+        "Qual limite vocÃª precisa lembrar ao aplicar esta decisÃ£o?",
+        "Seu percurso Ã© uma hipÃ³tese, nÃ£o uma medida de todos os leitores."
       ],
       [
-        "Como reconhecer a conclusão desta prática?",
-        "o percurso observado tem três pontos e uma aplicação"
+        "Como reconhecer a conclusÃ£o desta prÃ¡tica?",
+        "o percurso observado tem trÃªs pontos e uma aplicaÃ§Ã£o"
       ]
     ]
   },
   {
-    "titulo": "Dê uma função à cor e à textura",
-    "entrega": "descrever base, acento e acabamento numa composição",
-    "dor": "Uma escolha visual fica mais útil quando você consegue explicar o que observou. Nesta aula, transforme a impressão inicial numa decisão verificável.",
-    "antes": "Usar cinco cores fortes porque todas são favoritas.",
-    "depois": "Dar maior área ao creme, usar ocre no assunto e reservar um pequeno acento azul-esverdeado.",
+    "titulo": "DÃª uma funÃ§Ã£o Ã  cor e Ã  textura",
+    "entrega": "descrever base, acento e acabamento numa composiÃ§Ã£o",
+    "dor": "Uma escolha visual fica mais Ãºtil quando vocÃª consegue explicar o que observou. Nesta aula, transforme a impressÃ£o inicial numa decisÃ£o verificÃ¡vel.",
+    "antes": "Usar cinco cores fortes porque todas sÃ£o favoritas.",
+    "depois": "Dar maior Ã¡rea ao creme, usar ocre no assunto e reservar um pequeno acento azul-esverdeado.",
     "campos": [
-      "Base: área maior e discreta",
-      "Acento: área pequena que chama atenção",
+      "Base: Ã¡rea maior e discreta",
+      "Acento: Ã¡rea pequena que chama atenÃ§Ã£o",
       "Textura: acabamento que combina com o objetivo"
     ],
     "passos": [
-      "No papel, desenhe três áreas: uma grande, uma média e uma pequena. Use palavras se não tiver lápis colorido.",
-      "Associe base, assunto e acento a essas áreas. Escolha uma textura: papel, tecido, metal ou outra observável.",
-      "Explique a relação com seu objetivo. Para a feira, mostre acolhimento sem deixar o acento esconder a informação principal."
+      "No papel, desenhe trÃªs Ã¡reas: uma grande, uma mÃ©dia e uma pequena. Use palavras se nÃ£o tiver lÃ¡pis colorido.",
+      "Associe base, assunto e acento a essas Ã¡reas. Escolha uma textura: papel, tecido, metal ou outra observÃ¡vel.",
+      "Explique a relaÃ§Ã£o com seu objetivo. Para a feira, mostre acolhimento sem deixar o acento esconder a informaÃ§Ã£o principal."
     ],
-    "molde": "Objetivo: <mensagem>.\nBase e área: <cor + grande>.\nAssunto: <cor + média>.\nAcento: <cor + pequena>.\nTextura: <acabamento>.\nJustificativa: <relação com o objetivo>.",
-    "pronto": "as cores têm funções e a textura tem justificativa",
-    "confira": "Uma cor muda de efeito conforme a área e os elementos vizinhos.",
-    "calma": "Sem ferramenta de cor, escreva creme grande, ocre médio e azul-esverdeado pequeno. A relação importa antes do código.",
-    "q": "Um acento pequeno passou a ocupar quase toda a página. O que revisar?",
+    "molde": "Objetivo: <mensagem>.\nBase e Ã¡rea: <cor + grande>.\nAssunto: <cor + mÃ©dia>.\nAcento: <cor + pequena>.\nTextura: <acabamento>.\nJustificativa: <relaÃ§Ã£o com o objetivo>.",
+    "pronto": "as cores tÃªm funÃ§Ãµes e a textura tem justificativa",
+    "confira": "Uma cor muda de efeito conforme a Ã¡rea e os elementos vizinhos.",
+    "calma": "Sem ferramenta de cor, escreva creme grande, ocre mÃ©dio e azul-esverdeado pequeno. A relaÃ§Ã£o importa antes do cÃ³digo.",
+    "q": "Um acento pequeno passou a ocupar quase toda a pÃ¡gina. O que revisar?",
     "opcoes": [
-      "Sua função na composição",
-      "Só o nome escolhido para a cor",
-      "Nada, áreas nunca mudam atenção"
+      "Sua funÃ§Ã£o na composiÃ§Ã£o",
+      "SÃ³ o nome escolhido para a cor",
+      "Nada, Ã¡reas nunca mudam atenÃ§Ã£o"
     ],
     "correta": 0,
-    "observacao": "O papel, o tecido e a pequena amostra colorida diferem em área e acabamento. Observe o papel de cada um.",
-    "tarefa": "Dê uma função à cor e à textura",
+    "observacao": "O papel, o tecido e a pequena amostra colorida diferem em Ã¡rea e acabamento. Observe o papel de cada um.",
+    "tarefa": "DÃª uma funÃ§Ã£o Ã  cor e Ã  textura",
     "resumo": [
-      "Base: área maior e discreta",
-      "Acento: área pequena que chama atenção",
-      "Uma cor muda de efeito conforme a área e os elementos vizinhos."
+      "Base: Ã¡rea maior e discreta",
+      "Acento: Ã¡rea pequena que chama atenÃ§Ã£o",
+      "Uma cor muda de efeito conforme a Ã¡rea e os elementos vizinhos."
     ],
-    "ex1": "André, fotógrafo, aplica esta escolha ao material da feira Bairro Vivo: Dar maior área ao creme, usar ocre no assunto e reservar um pequeno acento azul-esverdeado.",
+    "ex1": "AndrÃ©, fotÃ³grafo, aplica esta escolha ao material da feira Bairro Vivo: Dar maior Ã¡rea ao creme, usar ocre no assunto e reservar um pequeno acento azul-esverdeado.",
     "ex2": "Marina, produtora cultural, anota antes de escolher: Textura: acabamento que combina com o objetivo",
     "cartoes": [
       [
-        "Um acento pequeno passou a ocupar quase toda a página. O que revisar?",
-        "Sua função na composição"
+        "Um acento pequeno passou a ocupar quase toda a pÃ¡gina. O que revisar?",
+        "Sua funÃ§Ã£o na composiÃ§Ã£o"
       ],
       [
-        "Qual limite você precisa lembrar ao aplicar esta decisão?",
-        "Uma cor muda de efeito conforme a área e os elementos vizinhos."
+        "Qual limite vocÃª precisa lembrar ao aplicar esta decisÃ£o?",
+        "Uma cor muda de efeito conforme a Ã¡rea e os elementos vizinhos."
       ],
       [
-        "Como reconhecer a conclusão desta prática?",
-        "as cores têm funções e a textura tem justificativa"
+        "Como reconhecer a conclusÃ£o desta prÃ¡tica?",
+        "as cores tÃªm funÃ§Ãµes e a textura tem justificativa"
       ]
     ]
   },
   {
-    "titulo": "Estude uma técnica em outro assunto",
-    "entrega": "produzir um estudo próprio e cinco regras com limites",
-    "dor": "Uma escolha visual fica mais útil quando você consegue explicar o que observou. Nesta aula, transforme a impressão inicial numa decisão verificável.",
-    "antes": "Copiar a composição inteira de uma obra e trocar apenas a assinatura.",
-    "depois": "Transferir a luz lateral para um objeto próprio. Escrever regras de uso, sem tratar o resultado como cópia da referência.",
+    "titulo": "Estude uma tÃ©cnica em outro assunto",
+    "entrega": "produzir um estudo prÃ³prio e cinco regras com limites",
+    "dor": "Uma escolha visual fica mais Ãºtil quando vocÃª consegue explicar o que observou. Nesta aula, transforme a impressÃ£o inicial numa decisÃ£o verificÃ¡vel.",
+    "antes": "Copiar a composiÃ§Ã£o inteira de uma obra e trocar apenas a assinatura.",
+    "depois": "Transferir a luz lateral para um objeto prÃ³prio. Escrever regras de uso, sem tratar o resultado como cÃ³pia da referÃªncia.",
     "campos": [
-      "Estudo: transferir uma decisão para outro assunto",
-      "Regras: luz, espaço, contraste, textura e repetição",
+      "Estudo: transferir uma decisÃ£o para outro assunto",
+      "Regras: luz, espaÃ§o, contraste, textura e repetiÃ§Ã£o",
       "Limite: cada regra depende do projeto"
     ],
     "passos": [
-      "Coloque um objeto próprio com a janela ao lado dele. Procure um lado claro e outro em sombra. Fotografe ou desenhe essa relação para estudar luz lateral.",
-      "Nas Notas, escreva cinco regras curtas para sua comunicação. Use as cinco linhas do molde e acrescente um limite a cada uma.",
-      "Compare o estudo com uma regra. Registre a evidência e o que você mudou para criar outro assunto."
+      "Coloque um objeto prÃ³prio com a janela ao lado dele. Procure um lado claro e outro em sombra. Fotografe ou desenhe essa relaÃ§Ã£o para estudar luz lateral.",
+      "Nas Notas, escreva cinco regras curtas para sua comunicaÃ§Ã£o. Use as cinco linhas do molde e acrescente um limite a cada uma.",
+      "Compare o estudo com uma regra. Registre a evidÃªncia e o que vocÃª mudou para criar outro assunto."
     ],
-    "molde": "Exemplo: usar luz lateral quando quiser mostrar relevo; conferir se a textura ficou visível.\n1 Luz: usar <decisão> quando <condição>.\n2 Espaço: reservar <área> quando <condição>.\n3 Contraste: destacar <elemento> quando <condição>.\n4 Textura: usar <acabamento> quando <condição>.\n5 Repetição: manter <sinal> quando <condição>.\nMeu estudo: <foto/desenho>; evidência <observação>.",
-    "pronto": "um estudo próprio tem evidência e cinco regras com condições",
-    "confira": "Aprender uma técnica não exige reproduzir uma obra inteira.",
-    "calma": "Use regras simples: reservar espaço claro quando houver título. Uma condição concreta é mais útil que uma regra absoluta.",
-    "q": "Qual estudo transfere uma técnica em vez de copiar a obra inteira?",
+    "molde": "Exemplo: usar luz lateral quando quiser mostrar relevo; conferir se a textura ficou visÃ­vel.\n1 Luz: usar <decisÃ£o> quando <condiÃ§Ã£o>.\n2 EspaÃ§o: reservar <Ã¡rea> quando <condiÃ§Ã£o>.\n3 Contraste: destacar <elemento> quando <condiÃ§Ã£o>.\n4 Textura: usar <acabamento> quando <condiÃ§Ã£o>.\n5 RepetiÃ§Ã£o: manter <sinal> quando <condiÃ§Ã£o>.\nMeu estudo: <foto/desenho>; evidÃªncia <observaÃ§Ã£o>.",
+    "pronto": "um estudo prÃ³prio tem evidÃªncia e cinco regras com condiÃ§Ãµes",
+    "confira": "Aprender uma tÃ©cnica nÃ£o exige reproduzir uma obra inteira.",
+    "calma": "Use regras simples: reservar espaÃ§o claro quando houver tÃ­tulo. Uma condiÃ§Ã£o concreta Ã© mais Ãºtil que uma regra absoluta.",
+    "q": "Qual estudo transfere uma tÃ©cnica em vez de copiar a obra inteira?",
     "opcoes": [
       "Mesma cena e mesmos elementos",
       "Mesma luz em outro assunto",
       "Mesma imagem com assinatura trocada"
     ],
     "correta": 1,
-    "observacao": "Os objetos mudam, mas a luz lateral continua sendo a decisão estudada. Compare sombra e volume.",
-    "tarefa": "Estude uma técnica em outro assunto",
+    "observacao": "Os objetos mudam, mas a luz lateral continua sendo a decisÃ£o estudada. Compare sombra e volume.",
+    "tarefa": "Estude uma tÃ©cnica em outro assunto",
     "resumo": [
-      "Estudo: transferir uma decisão para outro assunto",
-      "Regras: luz, espaço, contraste, textura e repetição",
-      "Aprender uma técnica não exige reproduzir uma obra inteira."
+      "Estudo: transferir uma decisÃ£o para outro assunto",
+      "Regras: luz, espaÃ§o, contraste, textura e repetiÃ§Ã£o",
+      "Aprender uma tÃ©cnica nÃ£o exige reproduzir uma obra inteira."
     ],
-    "ex1": "André, fotógrafo, aplica esta escolha ao material da feira Bairro Vivo: Transferir a luz lateral para um objeto próprio. Escrever regras de uso, sem tratar o resultado como cópia da referência.",
+    "ex1": "AndrÃ©, fotÃ³grafo, aplica esta escolha ao material da feira Bairro Vivo: Transferir a luz lateral para um objeto prÃ³prio. Escrever regras de uso, sem tratar o resultado como cÃ³pia da referÃªncia.",
     "ex2": "Marina, produtora cultural, anota antes de escolher: Limite: cada regra depende do projeto",
     "cartoes": [
       [
-        "Qual estudo transfere uma técnica em vez de copiar a obra inteira?",
+        "Qual estudo transfere uma tÃ©cnica em vez de copiar a obra inteira?",
         "Mesma luz em outro assunto"
       ],
       [
-        "Qual limite você precisa lembrar ao aplicar esta decisão?",
-        "Aprender uma técnica não exige reproduzir uma obra inteira."
+        "Qual limite vocÃª precisa lembrar ao aplicar esta decisÃ£o?",
+        "Aprender uma tÃ©cnica nÃ£o exige reproduzir uma obra inteira."
       ],
       [
-        "Como reconhecer a conclusão desta prática?",
-        "um estudo próprio tem evidência e cinco regras com condições"
+        "Como reconhecer a conclusÃ£o desta prÃ¡tica?",
+        "um estudo prÃ³prio tem evidÃªncia e cinco regras com condiÃ§Ãµes"
       ]
     ]
   },
   {
-    "titulo": "Compare três painéis pelo mesmo objetivo",
-    "entrega": "montar três direções e escolher uma com critérios",
-    "dor": "Uma escolha visual fica mais útil quando você consegue explicar o que observou. Nesta aula, transforme a impressão inicial numa decisão verificável.",
-    "antes": "Comparar um painel de comida com outro de máquinas sem objetivo comum.",
-    "depois": "Manter a feira Bairro Vivo como assunto. Comparar direção calma, acolhedora e enérgica pelo convite que cada uma sugere.",
+    "titulo": "Compare trÃªs painÃ©is pelo mesmo objetivo",
+    "entrega": "montar trÃªs direÃ§Ãµes e escolher uma com critÃ©rios",
+    "dor": "Uma escolha visual fica mais Ãºtil quando vocÃª consegue explicar o que observou. Nesta aula, transforme a impressÃ£o inicial numa decisÃ£o verificÃ¡vel.",
+    "antes": "Comparar um painel de comida com outro de mÃ¡quinas sem objetivo comum.",
+    "depois": "Manter a feira Bairro Vivo como assunto. Comparar direÃ§Ã£o calma, acolhedora e enÃ©rgica pelo convite que cada uma sugere.",
     "campos": [
-      "Objetivo: convidar famílias para um passeio calmo na feira",
-      "Três hipóteses: calma, acolhimento e energia",
-      "Escolha: assunto claro, clima adequado e espaço para mensagem"
+      "Objetivo: convidar famÃ­lias para um passeio calmo na feira",
+      "TrÃªs hipÃ³teses: calma, acolhimento e energia",
+      "Escolha: assunto claro, clima adequado e espaÃ§o para mensagem"
     ],
     "passos": [
-      "Objetivo do exercício: convidar famílias para um passeio calmo na feira. Divida uma folha em três partes. Faça três desenhos ou reúna três fotos próprias para cada direção.",
-      "Identifique calma, acolhimento e energia. Anote luz, cor e composição de cada painel. Não invente data, local nem preço.",
-      "Escolha uma direção pelos três critérios da ficha. Registre um motivo e um limite, sem chamar a opção preferida de universalmente melhor."
+      "Objetivo do exercÃ­cio: convidar famÃ­lias para um passeio calmo na feira. Divida uma folha em trÃªs partes. FaÃ§a trÃªs desenhos ou reÃºna trÃªs fotos prÃ³prias para cada direÃ§Ã£o.",
+      "Identifique calma, acolhimento e energia. Anote luz, cor e composiÃ§Ã£o de cada painel. NÃ£o invente data, local nem preÃ§o.",
+      "Escolha uma direÃ§Ã£o pelos trÃªs critÃ©rios da ficha. Registre um motivo e um limite, sem chamar a opÃ§Ã£o preferida de universalmente melhor."
     ],
-    "molde": "Objetivo comum: convidar famílias para um passeio calmo numa feira de bairro.\nA Calma: luz <qual>; cor <qual>; composição <qual>.\nB Acolhimento: luz <qual>; cor <qual>; composição <qual>.\nC Energia: luz <qual>; cor <qual>; composição <qual>.\nEscolha: <A/B/C>. Critérios: assunto, clima, espaço para mensagem.\nMotivo e limite: <decisão>.",
-    "pronto": "três painéis existem e um foi escolhido com justificativa",
-    "confira": "Preferência pessoal participa, mas o objetivo também precisa ser atendido.",
-    "calma": "Sem imagens disponíveis, faça desenhos simples e use palavras para luz e cor. Identifique que são estudos, não fotografias finais.",
-    "q": "O painel preferido esconde o assunto. Qual decisão é mais útil?",
+    "molde": "Objetivo comum: convidar famÃ­lias para um passeio calmo numa feira de bairro.\nA Calma: luz <qual>; cor <qual>; composiÃ§Ã£o <qual>.\nB Acolhimento: luz <qual>; cor <qual>; composiÃ§Ã£o <qual>.\nC Energia: luz <qual>; cor <qual>; composiÃ§Ã£o <qual>.\nEscolha: <A/B/C>. CritÃ©rios: assunto, clima, espaÃ§o para mensagem.\nMotivo e limite: <decisÃ£o>.",
+    "pronto": "trÃªs painÃ©is existem e um foi escolhido com justificativa",
+    "confira": "PreferÃªncia pessoal participa, mas o objetivo tambÃ©m precisa ser atendido.",
+    "calma": "Sem imagens disponÃ­veis, faÃ§a desenhos simples e use palavras para luz e cor. Identifique que sÃ£o estudos, nÃ£o fotografias finais.",
+    "q": "O painel preferido esconde o assunto. Qual decisÃ£o Ã© mais Ãºtil?",
     "opcoes": [
       "Revisar a clareza do assunto",
-      "Aprovar só pela preferência",
+      "Aprovar sÃ³ pela preferÃªncia",
       "Mudar o nome do arquivo e entregar"
     ],
     "correta": 0,
-    "observacao": "Os três painéis abordam a mesma feira com intensidades diferentes. Compare cada proposta com o mesmo objetivo.",
-    "tarefa": "Compare três painéis pelo mesmo objetivo",
+    "observacao": "Os trÃªs painÃ©is abordam a mesma feira com intensidades diferentes. Compare cada proposta com o mesmo objetivo.",
+    "tarefa": "Compare trÃªs painÃ©is pelo mesmo objetivo",
     "resumo": [
-      "Objetivo: convidar famílias para um passeio calmo na feira",
-      "Três hipóteses: calma, acolhimento e energia",
-      "Preferência pessoal participa, mas o objetivo também precisa ser atendido."
+      "Objetivo: convidar famÃ­lias para um passeio calmo na feira",
+      "TrÃªs hipÃ³teses: calma, acolhimento e energia",
+      "PreferÃªncia pessoal participa, mas o objetivo tambÃ©m precisa ser atendido."
     ],
-    "ex1": "André, fotógrafo, aplica esta escolha ao material da feira Bairro Vivo: Manter a feira Bairro Vivo como assunto. Comparar direção calma, acolhedora e enérgica pelo convite que cada uma sugere.",
-    "ex2": "Marina, produtora cultural, anota antes de escolher: Escolha: assunto claro, clima adequado e espaço para mensagem",
+    "ex1": "AndrÃ©, fotÃ³grafo, aplica esta escolha ao material da feira Bairro Vivo: Manter a feira Bairro Vivo como assunto. Comparar direÃ§Ã£o calma, acolhedora e enÃ©rgica pelo convite que cada uma sugere.",
+    "ex2": "Marina, produtora cultural, anota antes de escolher: Escolha: assunto claro, clima adequado e espaÃ§o para mensagem",
     "cartoes": [
       [
-        "O painel preferido esconde o assunto. Qual decisão é mais útil?",
+        "O painel preferido esconde o assunto. Qual decisÃ£o Ã© mais Ãºtil?",
         "Revisar a clareza do assunto"
       ],
       [
-        "Qual limite você precisa lembrar ao aplicar esta decisão?",
-        "Preferência pessoal participa, mas o objetivo também precisa ser atendido."
+        "Qual limite vocÃª precisa lembrar ao aplicar esta decisÃ£o?",
+        "PreferÃªncia pessoal participa, mas o objetivo tambÃ©m precisa ser atendido."
       ],
       [
-        "Como reconhecer a conclusão desta prática?",
-        "três painéis existem e um foi escolhido com justificativa"
+        "Como reconhecer a conclusÃ£o desta prÃ¡tica?",
+        "trÃªs painÃ©is existem e um foi escolhido com justificativa"
       ]
     ]
   },
   {
-    "titulo": "Crie três imagens com uma linguagem",
-    "entrega": "produzir uma pequena série e um vocabulário de dez decisões",
-    "dor": "Uma escolha visual fica mais útil quando você consegue explicar o que observou. Nesta aula, transforme a impressão inicial numa decisão verificável.",
-    "antes": "Três imagens sem relação, unidas apenas por um filtro.",
-    "depois": "Manter luz suave e cores quentes; variar espaço inteiro, detalhe e uso. Registrar dez palavras que possam ser apontadas nas imagens.",
+    "titulo": "Crie trÃªs imagens com uma linguagem",
+    "entrega": "produzir uma pequena sÃ©rie e um vocabulÃ¡rio de dez decisÃµes",
+    "dor": "Uma escolha visual fica mais Ãºtil quando vocÃª consegue explicar o que observou. Nesta aula, transforme a impressÃ£o inicial numa decisÃ£o verificÃ¡vel.",
+    "antes": "TrÃªs imagens sem relaÃ§Ã£o, unidas apenas por um filtro.",
+    "depois": "Manter luz suave e cores quentes; variar espaÃ§o inteiro, detalhe e uso. Registrar dez palavras que possam ser apontadas nas imagens.",
     "campos": [
-      "Série: espaço, detalhe e uso",
+      "SÃ©rie: espaÃ§o, detalhe e uso",
       "Linguagem: repetir luz, paleta e acabamento",
-      "Vocabulário: dez escolhas que você consegue mostrar"
+      "VocabulÃ¡rio: dez escolhas que vocÃª consegue mostrar"
     ],
     "passos": [
-      "Escolha um ambiente próprio e um objeto, como mesa e caderno. Fotografe espaço inteiro, detalhe e uso mantendo a mesma luz. Pode desenhar as três cenas se não puder fotografar.",
-      "Nas Notas, registre dez termos observáveis distribuídos entre as três imagens, não dez em cada uma. Use a lista como exemplo e adapte ao que realmente vê.",
-      "Compare as três imagens. Registre uma repetição e uma diferença de função. Substitua qualquer termo sem evidência por outro observável até ter dez decisões distintas."
+      "Escolha um ambiente prÃ³prio e um objeto, como mesa e caderno. Fotografe espaÃ§o inteiro, detalhe e uso mantendo a mesma luz. Pode desenhar as trÃªs cenas se nÃ£o puder fotografar.",
+      "Nas Notas, registre dez termos observÃ¡veis distribuÃ­dos entre as trÃªs imagens, nÃ£o dez em cada uma. Use a lista como exemplo e adapte ao que realmente vÃª.",
+      "Compare as trÃªs imagens. Registre uma repetiÃ§Ã£o e uma diferenÃ§a de funÃ§Ã£o. Substitua qualquer termo sem evidÃªncia por outro observÃ¡vel atÃ© ter dez decisÃµes distintas."
     ],
-    "molde": "Exemplo de vocabulário: luz lateral; sombra suave; fundo claro; ocre; papel fosco; margem ampla; plano aberto; detalhe próximo; linhas simples; ponto dominante.\nMinha série: <três arquivos ou desenhos>.\nRepete: <decisão>. Varia: <função>.\nTermo sem evidência: <qual>. Substituição observável: <outro termo, sem repetir decisão>.",
-    "pronto": "existem três imagens ou desenhos e dez decisões observáveis",
-    "confira": "Coerência não exige repetir o mesmo enquadramento.",
-    "calma": "Na cena de uso, fotografe sua própria mão com o objeto. Não precisa organizar uma feira nem envolver outras pessoas.",
-    "q": "Três peças repetem luz e paleta, mas mostram funções diferentes. Isso pode ser coerente?",
+    "molde": "Exemplo de vocabulÃ¡rio: luz lateral; sombra suave; fundo claro; ocre; papel fosco; margem ampla; plano aberto; detalhe prÃ³ximo; linhas simples; ponto dominante.\nMinha sÃ©rie: <trÃªs arquivos ou desenhos>.\nRepete: <decisÃ£o>. Varia: <funÃ§Ã£o>.\nTermo sem evidÃªncia: <qual>. SubstituiÃ§Ã£o observÃ¡vel: <outro termo, sem repetir decisÃ£o>.",
+    "pronto": "existem trÃªs imagens ou desenhos e dez decisÃµes observÃ¡veis",
+    "confira": "CoerÃªncia nÃ£o exige repetir o mesmo enquadramento.",
+    "calma": "Na cena de uso, fotografe sua prÃ³pria mÃ£o com o objeto. NÃ£o precisa organizar uma feira nem envolver outras pessoas.",
+    "q": "TrÃªs peÃ§as repetem luz e paleta, mas mostram funÃ§Ãµes diferentes. Isso pode ser coerente?",
     "opcoes": [
-      "Sim, com intenção clara",
-      "Não, só cópias iguais servem",
-      "Só quando os nomes são iguais"
+      "Sim, com intenÃ§Ã£o clara",
+      "NÃ£o, sÃ³ cÃ³pias iguais servem",
+      "SÃ³ quando os nomes sÃ£o iguais"
     ],
     "correta": 0,
-    "observacao": "O conjunto mostra espaço, tecido em detalhe e uso das cadeiras. A luz e a paleta aproximam as três imagens.",
-    "tarefa": "Crie três imagens com uma linguagem",
+    "observacao": "O conjunto mostra espaÃ§o, tecido em detalhe e uso das cadeiras. A luz e a paleta aproximam as trÃªs imagens.",
+    "tarefa": "Crie trÃªs imagens com uma linguagem",
     "resumo": [
-      "Série: espaço, detalhe e uso",
+      "SÃ©rie: espaÃ§o, detalhe e uso",
       "Linguagem: repetir luz, paleta e acabamento",
-      "Coerência não exige repetir o mesmo enquadramento."
+      "CoerÃªncia nÃ£o exige repetir o mesmo enquadramento."
     ],
-    "ex1": "André, fotógrafo, aplica esta escolha ao material da feira Bairro Vivo: Manter luz suave e cores quentes; variar espaço inteiro, detalhe e uso. Registrar dez palavras que possam ser apontadas nas imagens.",
-    "ex2": "Marina, produtora cultural, anota antes de escolher: Vocabulário: dez escolhas que você consegue mostrar",
+    "ex1": "AndrÃ©, fotÃ³grafo, aplica esta escolha ao material da feira Bairro Vivo: Manter luz suave e cores quentes; variar espaÃ§o inteiro, detalhe e uso. Registrar dez palavras que possam ser apontadas nas imagens.",
+    "ex2": "Marina, produtora cultural, anota antes de escolher: VocabulÃ¡rio: dez escolhas que vocÃª consegue mostrar",
     "cartoes": [
       [
-        "Três peças repetem luz e paleta, mas mostram funções diferentes. Isso pode ser coerente?",
-        "Sim, com intenção clara"
+        "TrÃªs peÃ§as repetem luz e paleta, mas mostram funÃ§Ãµes diferentes. Isso pode ser coerente?",
+        "Sim, com intenÃ§Ã£o clara"
       ],
       [
-        "Qual limite você precisa lembrar ao aplicar esta decisão?",
-        "Coerência não exige repetir o mesmo enquadramento."
+        "Qual limite vocÃª precisa lembrar ao aplicar esta decisÃ£o?",
+        "CoerÃªncia nÃ£o exige repetir o mesmo enquadramento."
       ],
       [
-        "Como reconhecer a conclusão desta prática?",
-        "existem três imagens ou desenhos e dez decisões observáveis"
+        "Como reconhecer a conclusÃ£o desta prÃ¡tica?",
+        "existem trÃªs imagens ou desenhos e dez decisÃµes observÃ¡veis"
       ]
     ]
   },
   {
-    "titulo": "Revise uma peça e guarde o aprendizado",
-    "entrega": "fazer uma revisão e registrar antes, depois e motivo",
-    "dor": "Uma escolha visual fica mais útil quando você consegue explicar o que observou. Nesta aula, transforme a impressão inicial numa decisão verificável.",
-    "antes": "Mudar tudo e dizer que a nova versão ficou melhor sem evidência.",
-    "depois": "Retirar um elemento que compete com o assunto. Comparar versões no mesmo tamanho e explicar a mudança.",
+    "titulo": "Revise uma peÃ§a e guarde o aprendizado",
+    "entrega": "fazer uma revisÃ£o e registrar antes, depois e motivo",
+    "dor": "Uma escolha visual fica mais Ãºtil quando vocÃª consegue explicar o que observou. Nesta aula, transforme a impressÃ£o inicial numa decisÃ£o verificÃ¡vel.",
+    "antes": "Mudar tudo e dizer que a nova versÃ£o ficou melhor sem evidÃªncia.",
+    "depois": "Retirar um elemento que compete com o assunto. Comparar versÃµes no mesmo tamanho e explicar a mudanÃ§a.",
     "campos": [
       "Antes: localizar um problema relacionado ao objetivo",
-      "Depois: alterar uma decisão e conferir",
-      "Caderno: guardar evidência e próximo estudo"
+      "Depois: alterar uma decisÃ£o e conferir",
+      "Caderno: guardar evidÃªncia e prÃ³ximo estudo"
     ],
     "passos": [
-      "Escolha uma foto ou desenho seu. Nas Notas, escreva um problema: assunto pequeno, excesso de elementos ou falta de espaço.",
-      "Na galeria, duplique a foto e use Editar > Recortar para reduzir uma distração. No papel, redesenhe a composição retirando um elemento. Preserve o original.",
-      "Compare as versões no mesmo tamanho. Escreva o que melhorou ou piorou, a regra aplicada e um próximo estudo de dez minutos."
+      "Escolha uma foto ou desenho seu. Nas Notas, escreva um problema: assunto pequeno, excesso de elementos ou falta de espaÃ§o.",
+      "Na galeria, duplique a foto e use Editar > Recortar para reduzir uma distraÃ§Ã£o. No papel, redesenhe a composiÃ§Ã£o retirando um elemento. Preserve o original.",
+      "Compare as versÃµes no mesmo tamanho. Escreva o que melhorou ou piorou, a regra aplicada e um prÃ³ximo estudo de dez minutos."
     ],
-    "molde": "Antes: <problema>.\nAlteração realizada: <uma decisão>.\nDepois: <evidência de melhora ou piora>.\nRegra aplicada: <qual e limite>.\nArquivos/desenhos: <identificação das duas versões>.\nPróximo estudo: <técnica + dez minutos>.",
-    "pronto": "uma revisão real tem antes, depois e uma conclusão",
-    "confira": "Se a revisão piorar o objetivo, manter o original é uma decisão válida.",
-    "calma": "Não encontrou Recortar? Faça a revisão em desenho no papel e guarde os dois. Registre o método realmente usado.",
-    "q": "A revisão ficou bonita, mas cortou informação necessária. O que fazer?",
+    "molde": "Antes: <problema>.\nAlteraÃ§Ã£o realizada: <uma decisÃ£o>.\nDepois: <evidÃªncia de melhora ou piora>.\nRegra aplicada: <qual e limite>.\nArquivos/desenhos: <identificaÃ§Ã£o das duas versÃµes>.\nPrÃ³ximo estudo: <tÃ©cnica + dez minutos>.",
+    "pronto": "uma revisÃ£o real tem antes, depois e uma conclusÃ£o",
+    "confira": "Se a revisÃ£o piorar o objetivo, manter o original Ã© uma decisÃ£o vÃ¡lida.",
+    "calma": "NÃ£o encontrou Recortar? FaÃ§a a revisÃ£o em desenho no papel e guarde os dois. Registre o mÃ©todo realmente usado.",
+    "q": "A revisÃ£o ficou bonita, mas cortou informaÃ§Ã£o necessÃ¡ria. O que fazer?",
     "opcoes": [
-      "Manter a revisão sem conferir",
+      "Manter a revisÃ£o sem conferir",
       "Rever ou manter o original",
       "Inventar uma justificativa de sucesso"
     ],
     "correta": 1,
-    "observacao": "A segunda composição reduz a disputa visual. Compare a clareza do assunto, não apenas a quantidade de elementos.",
-    "tarefa": "Revise uma peça e guarde o aprendizado",
+    "observacao": "A segunda composiÃ§Ã£o reduz a disputa visual. Compare a clareza do assunto, nÃ£o apenas a quantidade de elementos.",
+    "tarefa": "Revise uma peÃ§a e guarde o aprendizado",
     "resumo": [
       "Antes: localizar um problema relacionado ao objetivo",
-      "Depois: alterar uma decisão e conferir",
-      "Se a revisão piorar o objetivo, manter o original é uma decisão válida."
+      "Depois: alterar uma decisÃ£o e conferir",
+      "Se a revisÃ£o piorar o objetivo, manter o original Ã© uma decisÃ£o vÃ¡lida."
     ],
-    "ex1": "André, fotógrafo, aplica esta escolha ao material da feira Bairro Vivo: Retirar um elemento que compete com o assunto. Comparar versões no mesmo tamanho e explicar a mudança.",
-    "ex2": "Marina, produtora cultural, anota antes de escolher: Caderno: guardar evidência e próximo estudo",
+    "ex1": "AndrÃ©, fotÃ³grafo, aplica esta escolha ao material da feira Bairro Vivo: Retirar um elemento que compete com o assunto. Comparar versÃµes no mesmo tamanho e explicar a mudanÃ§a.",
+    "ex2": "Marina, produtora cultural, anota antes de escolher: Caderno: guardar evidÃªncia e prÃ³ximo estudo",
     "cartoes": [
       [
-        "A revisão ficou bonita, mas cortou informação necessária. O que fazer?",
+        "A revisÃ£o ficou bonita, mas cortou informaÃ§Ã£o necessÃ¡ria. O que fazer?",
         "Rever ou manter o original"
       ],
       [
-        "Qual limite você precisa lembrar ao aplicar esta decisão?",
-        "Se a revisão piorar o objetivo, manter o original é uma decisão válida."
+        "Qual limite vocÃª precisa lembrar ao aplicar esta decisÃ£o?",
+        "Se a revisÃ£o piorar o objetivo, manter o original Ã© uma decisÃ£o vÃ¡lida."
       ],
       [
-        "Como reconhecer a conclusão desta prática?",
-        "uma revisão real tem antes, depois e uma conclusão"
+        "Como reconhecer a conclusÃ£o desta prÃ¡tica?",
+        "uma revisÃ£o real tem antes, depois e uma conclusÃ£o"
       ]
     ]
   }

@@ -1,19 +1,19 @@
 {
   "id": "olhar-treinado-v62",
-  "titulo": "Olhar Treinado v6.2 â€” Gosto Visual e EstÃ©ticas",
+  "titulo": "Olhar Treinado v6.2 ê¢â¬â Gosto Visual e EstêÂ©ticas",
   "titulo_html": "Treine seu <em>olhar</em>",
   "curso_curto": "Olhar v6.2",
-  "kicker": "Olhar Treinado v6.2 Â· 4 mÃ³dulos Â· 12 aulas",
-  "lead": "Transforme gosto em decisÃµes que vocÃª consegue explicar. Observe referÃªncias, compare estÃ©ticas e produza estudos prÃ³prios com critÃ©rios claros.",
+  "kicker": "Olhar Treinado v6.2 êÂ· 4 mêÂ³dulos êÂ· 12 aulas",
+  "lead": "Transforme gosto em decisêÂµes que vocêÂª consegue explicar. Observe referêÂªncias, compare estêÂ©ticas e produza estudos prêÂ³prios com critêÂ©rios claros.",
   "imagem_trilha": "assets/img/trilha.webp",
-  "alt_trilha": "FotÃ³grafo e produtora cultural observam referÃªncias visuais para uma feira de bairro.",
-  "rodape": "Olhar Treinado v6.2 Â· ARCKHÉ AI PRO Â· <a href=\"landing.html\">sobre o curso</a>",
+  "alt_trilha": "FotêÂ³grafo e produtora cultural observam referêÂªncias visuais para uma feira de bairro.",
+  "rodape": "Olhar Treinado v6.2 êÂ· ARCKHê AI PRO êÂ· <a href=\"landing.html\">sobre o curso</a>",
   "landing": "landing.html",
   "glossario": true,
   "modulos": [
     {
-      "titulo": "MÃ³dulo 1 Â· Observe, selecione e descreva",
-      "resumo": "VocÃª vai transformar uma coleÃ§Ã£o de imagens em um painel que ensina decisÃµes visuais.",
+      "titulo": "MêÂ³dulo 1 êÂ· Observe, selecione e descreva",
+      "resumo": "VocêÂª vai transformar uma coleêÂ§êÂ£o de imagens em um painel que ensina decisêÂµes visuais.",
       "aulas": [
         1,
         2,
@@ -21,8 +21,8 @@
       ]
     },
     {
-      "titulo": "MÃ³dulo 2 Â· Sete famÃ­lias estÃ©ticas, muitas possibilidades",
-      "resumo": "VocÃª vai escolher uma direÃ§Ã£o pelo objetivo e descrevÃª-la sem depender de rÃ³tulos vagos.",
+      "titulo": "MêÂ³dulo 2 êÂ· Sete famêÂ­lias estêÂ©ticas, muitas possibilidades",
+      "resumo": "VocêÂª vai escolher uma direêÂ§êÂ£o pelo objetivo e descrevêÂª-la sem depender de rêÂ³tulos vagos.",
       "aulas": [
         4,
         5,
@@ -30,8 +30,8 @@
       ]
     },
     {
-      "titulo": "MÃ³dulo 3 Â· Desmonte referÃªncias e construa regras prÃ³prias",
-      "resumo": "VocÃª vai relacionar cada decisÃ£o visual a uma funÃ§Ã£o e testar uma tÃ©cnica em trabalho prÃ³prio.",
+      "titulo": "MêÂ³dulo 3 êÂ· Desmonte referêÂªncias e construa regras prêÂ³prias",
+      "resumo": "VocêÂª vai relacionar cada decisêÂ£o visual a uma funêÂ§êÂ£o e testar uma têÂ©cnica em trabalho prêÂ³prio.",
       "aulas": [
         7,
         8,
@@ -39,8 +39,8 @@
       ]
     },
     {
-      "titulo": "MÃ³dulo 4 Â· Projeto final: sua direÃ§Ã£o visual em prÃ¡tica",
-      "resumo": "VocÃª vai produzir trÃªs painÃ©is, escolher uma linguagem e revisar uma peÃ§a com evidÃªncias.",
+      "titulo": "MêÂ³dulo 4 êÂ· Projeto final: sua direêÂ§êÂ£o visual em prêÂ¡tica",
+      "resumo": "VocêÂª vai produzir trêÂªs painêÂ©is, escolher uma linguagem e revisar uma peêÂ§a com evidêÂªncias.",
       "aulas": [
         10,
         11,

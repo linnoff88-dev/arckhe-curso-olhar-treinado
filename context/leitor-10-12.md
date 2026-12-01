@@ -2,7 +2,7 @@
 
 Data: 2026-09-25. Persona: Marina, produtora cultural de 52 anos; fotos e Notas no celular, sem formaçêo em design; intervalo de 15 minutos. Método: TESTE-HUMANO.md da skill v6. Sem herdar notas de outros cursos.
 
-Li os HTML completos e examinei diretamente 21 capturas de 390px em `/home/nmaldaner/projetos/output/curso-olhar-treinado/mobile/`: telas 01, 03, 04, 05, 06, 07 e 08 das aulas 10–12. As capturas 01 e 05 da aula 12 mostram imagem quebrada. Verifiquei que `assets/img/aula-12.webp` já existe e abri esse arquivo original com view_image: a comparaçêo antes/depois está disponível no arquivo. Isso permite avaliar seu conteúdo, mas nêo comprova a renderizaçêo mobile atual; será necessária captura atualizada. Nêo alterei aulas nem executei as práticas fisicamente.
+Li os HTML completos e examinei diretamente 21 capturas de 390px em `/home/nmaldaner/projetos/output/arckhe-curso-olhar-treinado/mobile/`: telas 01, 03, 04, 05, 06, 07 e 08 das aulas 10–12. As capturas 01 e 05 da aula 12 mostram imagem quebrada. Verifiquei que `assets/img/aula-12.webp` já existe e abri esse arquivo original com view_image: a comparaçêo antes/depois está disponível no arquivo. Isso permite avaliar seu conteúdo, mas nêo comprova a renderizaçêo mobile atual; será necessária captura atualizada. Nêo alterei aulas nem executei as práticas fisicamente.
 
 | Aula | Entendi e consigo usar | Principal ajuste |
 |---|---:|---|

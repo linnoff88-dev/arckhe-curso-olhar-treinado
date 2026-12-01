@@ -2,7 +2,7 @@
 
 Data: 2026-09-25. Método: TESTE-HUMANO.md v6. Persona: Marina, produtora cultural de 52 anos, usa fotos e Notas no celular, iniciante em design, com 15 minutos de intervalo. Esta é uma simulaçêo, nêo teste com participante real nem mediçêo cronometrada.
 
-Li AGENTS.md e o texto integral das três aulas. Inspecionei capturas de 390px `01`, `03`, `04`, `05`, `06`, `07`, `08` em `/home/nmaldaner/projetos/output/curso-olhar-treinado/mobile/aula-N/`. Os três steps de cada aula, as práticas e os critérios de conclusêo foram considerados. Textos, fichas e controles cabem na largura observada; nêo vi corte horizontal. As cenas sêo explicitamente identificadas como ilustrações didáticas Codex, sem atribuiçêo a produções reais de alunos.
+Li AGENTS.md e o texto integral das três aulas. Inspecionei capturas de 390px `01`, `03`, `04`, `05`, `06`, `07`, `08` em `/home/nmaldaner/projetos/output/arckhe-curso-olhar-treinado/mobile/aula-N/`. Os três steps de cada aula, as práticas e os critérios de conclusêo foram considerados. Textos, fichas e controles cabem na largura observada; nêo vi corte horizontal. As cenas sêo explicitamente identificadas como ilustrações didáticas Codex, sem atribuiçêo a produções reais de alunos.
 
 ## Aula 7 — Anote o caminho do seu olhar — 9,0/10
 

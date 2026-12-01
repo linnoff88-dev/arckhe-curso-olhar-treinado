@@ -2,7 +2,7 @@
 
 Data: 2026-09-25. Persona: **AndrêÂ©, 33 anos, fotêÂ³grafo**, conhece cêÂ¢mera, exposiêÂ§êÂ£o e enquadramento, busca vocabulêÂ¡rio e decisêÂµes de linguagem visual. Celular, 15 minutos. SimulaêÂ§êÂ£o, nêÂ£o entrevista com participante real.
 
-Li `AGENTS.md`, os textos integrais das aulas 4ê¢â¬â6 e apliquei `TESTE-HUMANO.md` v6 jêÂ¡ lido nesta sessêÂ£o. Inspecionei com `view_image` 18 capturas de 390 px (`03`ê¢â¬â`08` de cada aula), em `/home/nmaldaner/projetos/output/curso-olhar-treinado/mobile/aula-N/`. TambêÂ©m abri as ilustraêÂ§êÂµes integrais `assets/img/aula-5.webp` e `aula-6.webp` para distinguir falta de detalhe no celular de falta de evidêÂªncia na prêÂ³pria imagem. NêÂ£o executei botêÂµes nem geraêÂ§êÂ£o.
+Li `AGENTS.md`, os textos integrais das aulas 4ê¢â¬â6 e apliquei `TESTE-HUMANO.md` v6 jêÂ¡ lido nesta sessêÂ£o. Inspecionei com `view_image` 18 capturas de 390 px (`03`ê¢â¬â`08` de cada aula), em `/home/nmaldaner/projetos/output/arckhe-curso-olhar-treinado/mobile/aula-N/`. TambêÂ©m abri as ilustraêÂ§êÂµes integrais `assets/img/aula-5.webp` e `aula-6.webp` para distinguir falta de detalhe no celular de falta de evidêÂªncia na prêÂ³pria imagem. NêÂ£o executei botêÂµes nem geraêÂ§êÂ£o.
 
 | Aula | Entendi e consigo usar | Principal resultado |
 |---|---:|---|

@@ -2,7 +2,7 @@
 
 Data: 2026-09-25. Persona: Marina, produtora cultural de 52 anos; usa fotos e Notas no celular, sem formaçêo em design, com 15 minutos disponíveis. Aplicaçêo de TESTE-HUMANO.md da skill v6. Notas independentes dos outros cursos.
 
-Li AGENTS.md, os HTML completos das aulas e inspecionei diretamente 21 capturas mobile de 390px: telas 01, 03, 04, 05, 06, 07 e 08 de cada aula em `/home/nmaldaner/projetos/output/curso-olhar-treinado/mobile/`. Nêo alterei aulas nem executei fotografia real. As imagens sêo ilustrações didáticas Codex; nêo foram interpretadas como documentaçêo de evento real.
+Li AGENTS.md, os HTML completos das aulas e inspecionei diretamente 21 capturas mobile de 390px: telas 01, 03, 04, 05, 06, 07 e 08 de cada aula em `/home/nmaldaner/projetos/output/arckhe-curso-olhar-treinado/mobile/`. Nêo alterei aulas nem executei fotografia real. As imagens sêo ilustrações didáticas Codex; nêo foram interpretadas como documentaçêo de evento real.
 
 | Aula | Entendi e consigo usar | Mudança prioritária |
 |---|---:|---|

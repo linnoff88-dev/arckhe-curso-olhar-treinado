@@ -1,40 +1,36 @@
-# Olhar Treinado v6.2 ê¢â¬â Gosto Visual e EstêÂ©ticas
+[![arckhe-curso-olhar-treinado — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-curso-olhar-treinado/)
 
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+# Olhar Treinado v6.2 — Gosto Visual e Estéticas
 
+Curso aberto e gratuito: quatro módulos, 12 aulas de aproximadamente 15 minutos.
+Observe referências, descreva escolhas e produza estudos próprios para a feira fictícia Bairro Vivo.
 
-Curso aberto e gratuito: quatro mêÂ³dulos, 12 aulas de aproximadamente 15 minutos.
-Observe referêÂªncias, descreva escolhas e produza estudos prêÂ³prios para a feira fictêÂ­cia Bairro Vivo.
+[Abra o curso](https://linnoff88-dev.github.io/arckhe-curso-olhar-treinado/).
 
-[Abra o curso](https://linnoff88-dev.github.io/
-
-As ilustraêÂ§êÂµes didêÂ¡ticas foram geradas exclusivamente com Codex image_gen. O formato segue o estilo OSWork v6.2.
-As prêÂ¡ticas podem ser feitas com fotos prêÂ³prias, recortes autorizados ou desenhos. NêÂ£o exigem uma ferramenta paga.
+As ilustrações didáticas foram geradas exclusivamente com Codex image_gen. O formato segue o estilo OSWork v6.2.
+As práticas podem ser feitas com fotos próprias, recortes autorizados ou desenhos. Não exigem uma ferramenta paga.
 
 ## Fontes e montagem
 
-`context/conteudo-base.json` e `context/aulas-editoriais.json` contêÂªm o conteêÂºdo autoral.
-`python3 montar.py` gera as aulas e invoca o montador oficial ARCKHê v6.
-`assets/aula.css` e `assets/curso.js` sêÂ£o cêÂ³pias do motor oficial sem alteraêÂ§êÂµes.
-`context/imagens-codex.json` registra os prompts e originais; `context/leitor-*.md` registra revisêÂµes simuladas.
-NêÂ£o hêÂ¡ publicaêÂ§êÂ£o de vêÂ­deos, transcriêÂ§êÂµes ou imagens do acervo privado de terceiros.
+`context/conteudo-base.json` e `context/aulas-editoriais.json` contêm o conteúdo autoral.
+`python3 montar.py` gera as aulas e invoca o montador oficial ARCKHÉ AI v6.
+`assets/aula.css` e `assets/curso.js` são cópias do motor oficial sem alterações.
+`context/imagens-codex.json` registra os prompts e originais; `context/leitor-*.md` registra revisões simuladas.
+Não há publicação de vídeos, transcrições ou imagens do acervo privado de terceiros.
 
-## Mais no ARCKHê AI
+## Mais no ARCKHÉ AI
 
-- [Ficha do curso](https://www.ARCKHê AI/cursos/285-olhar-treinado-v6-2-gosto-visual-e-esteticas/)
-- [Guia para aprender IA](https://www.ARCKHê AI/aprender-inteligencia-artificial/)
-- [CatêÂ¡logo](https://www.ARCKHê AI/cursos/)
+- [Ficha do curso](https://linnoff88-dev.github.io/arckhe-curso-olhar-treinado/cursos/285-olhar-treinado-v6-2-gosto-visual-e-esteticas/)
+- [Guia para aprender IA](https://linnoff88-dev.github.io/arckhe-curso-olhar-treinado/aprender-inteligencia-artificial/)
+- [Catálogo](https://linnoff88-dev.github.io/arckhe-curso-olhar-treinado/cursos/)
 
-## English / EspaêÂ±ol
+## English / Español
 
-[English](https://linnoff88-dev.github.io/ êÂ· [EspaêÂ±ol](https://linnoff88-dev.github.io/
+[English](https://linnoff88-dev.github.io/arckhe-curso-olhar-treinado/en/) · [Español](https://linnoff88-dev.github.io/arckhe-curso-olhar-treinado/es/)
 
-Textos traduzidos com GPT-6 Luna por subagentes nativos da assinatura Codex, sem API externa. IlustraêÂ§êÂµes originais compartilhadas; progresso e anotaêÂ§êÂµes separados por idioma.
+Textos traduzidos com GPT-6 Luna por subagentes nativos da assinatura Codex, sem API externa. Ilustrações originais compartilhadas; progresso e anotações separados por idioma.
 
-ApêÂ³s montar o portuguêÂªs, reaplique os catêÂ¡logos salvos:
+Após montar o português, reaplique os catálogos salvos:
 
 ```sh
 python3 scripts/i18n_local.py build .
@@ -42,21 +38,14 @@ python3 scripts/verify_i18n.py .
 node scripts/check_i18n_browser.cjs . /tmp/curso-i18n-checks
 ```
 
-Requer Python/BeautifulSoup e os pacotes locais Babel/Playwright indicados nos scripts. A montagem nêÂ£o chama modelos nem redes. MudanêÂ§as na fonte PT exigem revisar os catêÂ¡logos `i18n/`. O motor oficial `assets/curso.js` êÂ© preservado; a proteêÂ§êÂ£o de importaêÂ§êÂ£o êÂ© gerada em `assets/curso-i18n.js` e nas ediêÂ§êÂµes traduzidas.
+Requer Python/BeautifulSoup e os pacotes locais Babel/Playwright indicados nos scripts. A montagem não chama modelos nem redes. Mudanças na fonte PT exigem revisar os catálogos `i18n/`. O motor oficial `assets/curso.js` é preservado; a proteção de importação é gerada em `assets/curso-i18n.js` e nas edições traduzidas.
 
-EvidêÂªncias em `context/validacao-i18n.md`. RevisêÂµes por agentes sêÂ£o simuladas, nêÂ£o testes com alunos reais.
+Evidências em `context/validacao-i18n.md`. Revisões por agentes são simuladas, não testes com alunos reais.
 
-<!-- ARCKHê-backlink:v1 -->
-## Mais no ARCKHê AI
+<!-- arckhe-backlink:v1 -->
+## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://www.ARCKHê AI/cursos/285-olhar-treinado-v6-2-gosto-visual-e-esteticas/)
-- [Guia: como aprender inteligêÂªncia artificial](https://www.ARCKHê AI/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://www.ARCKHê AI/cursos/)
-<!-- /ARCKHê-backlink:v1 -->
-
----
-
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-curso-olhar-treinado/cursos/285-olhar-treinado-v6-2-gosto-visual-e-esteticas/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-curso-olhar-treinado/aprender-inteligencia-artificial/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-curso-olhar-treinado/cursos/)
+<!-- /arckhe-backlink:v1 -->

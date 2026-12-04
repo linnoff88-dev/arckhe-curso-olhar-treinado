@@ -20,9 +20,9 @@ Não há publicação de vídeos, transcrições ou imagens do acervo privado de
 
 ## Mais no ARCKHÉ AI
 
-- [Ficha do curso](https://linnoff88-dev.github.io/arckhe-curso-olhar-treinado/cursos/285-olhar-treinado-v6-2-gosto-visual-e-esteticas/)
-- [Guia para aprender IA](https://linnoff88-dev.github.io/arckhe-curso-olhar-treinado/aprender-inteligencia-artificial/)
-- [Catálogo](https://linnoff88-dev.github.io/arckhe-curso-olhar-treinado/cursos/)
+- [Ficha do curso](https://linnoff88-dev.github.io/arckhe-curso-olhar-treinado/)
+- [Guia para aprender IA](https://linnoff88-dev.github.io/arckhe-curso-olhar-treinado/)
+- [Catálogo](https://linnoff88-dev.github.io/arckhe-curso-olhar-treinado/)
 
 ## English / Español
 
@@ -45,7 +45,7 @@ Evidências em `context/validacao-i18n.md`. Revisões por agentes são simuladas
 <!-- arckhe-backlink:v1 -->
 ## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-curso-olhar-treinado/cursos/285-olhar-treinado-v6-2-gosto-visual-e-esteticas/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-curso-olhar-treinado/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-curso-olhar-treinado/cursos/)
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-curso-olhar-treinado/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-curso-olhar-treinado/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-curso-olhar-treinado/)
 <!-- /arckhe-backlink:v1 -->

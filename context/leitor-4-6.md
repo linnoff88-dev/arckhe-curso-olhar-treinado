@@ -2,7 +2,7 @@
 
 Data: 2026-09-25. Persona: **André, 33 anos, fotógrafo**, conhece câmera, exposição e enquadramento, busca vocabulário e decisões de linguagem visual. Celular, 15 minutos. Simulação, não entrevista com participante real.
 
-Li `AGENTS.md`, os textos integrais das aulas 4–6 e apliquei `TESTE-HUMANO.md` v6 já lido nesta sessão. Inspecionei com `view_image` 18 capturas de 390 px (`03`–`08` de cada aula), em `/home/nmaldaner/projetos/output/curso-olhar-treinado/mobile/aula-N/`. Também abri as ilustrações integrais `assets/img/aula-5.webp` e `aula-6.webp` para distinguir falta de detalhe no celular de falta de evidência na própria imagem. Não executei botões nem geração.
+Li `AGENTS.md`, os textos integrais das aulas 4–6 e apliquei `TESTE-HUMANO.md` v6 já lido nesta sessão. Inspecionei com `view_image` 18 capturas de 390 px (`03`–`08` de cada aula), em `/home/nmaldaner/projetos/output/arckhe-curso-olhar-treinado/mobile/aula-N/`. Também abri as ilustrações integrais `assets/img/aula-5.webp` e `aula-6.webp` para distinguir falta de detalhe no celular de falta de evidência na própria imagem. Não executei botões nem geração.
 
 | Aula | Entendi e consigo usar | Principal resultado |
 |---|---:|---|

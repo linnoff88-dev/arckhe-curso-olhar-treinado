@@ -1,11 +1,11 @@
-[![arckhe-curso-olhar-treinado — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-curso-olhar-treinado/)
+[![arckhe-curso-olhar-treinado — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-curso-olhar-treinado/guia/)
 
 # Olhar Treinado v6.2 — Gosto Visual e Estéticas
 
 Curso aberto e gratuito: quatro módulos, 12 aulas de aproximadamente 15 minutos.
 Observe referências, descreva escolhas e produza estudos próprios para a feira fictícia Bairro Vivo.
 
-[Abra o curso](https://linnoff88-dev.github.io/arckhe-curso-olhar-treinado/).
+[Abra o curso](https://linnoff88-dev.github.io/arckhe-curso-olhar-treinado/guia/).
 
 As ilustrações didáticas foram geradas exclusivamente com Codex image_gen. O formato segue o estilo OSWork v6.2.
 As práticas podem ser feitas com fotos próprias, recortes autorizados ou desenhos. Não exigem uma ferramenta paga.
@@ -20,13 +20,13 @@ Não há publicação de vídeos, transcrições ou imagens do acervo privado de
 
 ## Mais no ARCKHÉ AI
 
-- [Ficha do curso](https://linnoff88-dev.github.io/arckhe-curso-olhar-treinado/)
-- [Guia para aprender IA](https://linnoff88-dev.github.io/arckhe-curso-olhar-treinado/)
-- [Catálogo](https://linnoff88-dev.github.io/arckhe-curso-olhar-treinado/)
+- [Ficha do curso](https://linnoff88-dev.github.io/arckhe-curso-olhar-treinado/guia/)
+- [Guia para aprender IA](https://linnoff88-dev.github.io/arckhe-curso-olhar-treinado/guia/)
+- [Catálogo](https://linnoff88-dev.github.io/arckhe-curso-olhar-treinado/guia/)
 
 ## English / Español
 
-[English](https://linnoff88-dev.github.io/arckhe-curso-olhar-treinado/en/) · [Español](https://linnoff88-dev.github.io/arckhe-curso-olhar-treinado/es/)
+[English](https://linnoff88-dev.github.io/arckhe-curso-olhar-treinado/guia/en/) · [Español](https://linnoff88-dev.github.io/arckhe-curso-olhar-treinado/guia/es/)
 
 Textos traduzidos com GPT-6 Luna por subagentes nativos da assinatura Codex, sem API externa. Ilustrações originais compartilhadas; progresso e anotações separados por idioma.
 
@@ -45,7 +45,7 @@ Evidências em `context/validacao-i18n.md`. Revisões por agentes são simuladas
 <!-- arckhe-backlink:v1 -->
 ## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-curso-olhar-treinado/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-curso-olhar-treinado/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-curso-olhar-treinado/)
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-curso-olhar-treinado/guia/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-curso-olhar-treinado/guia/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-curso-olhar-treinado/guia/)
 <!-- /arckhe-backlink:v1 -->
